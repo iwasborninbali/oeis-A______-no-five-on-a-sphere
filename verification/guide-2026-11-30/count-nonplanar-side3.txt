@@ -1,0 +1,2 @@
+n=3: non-planar admissible sets of 8 points: 984
+n=3: non-planar admissible sets of 9 points: 0
