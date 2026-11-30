@@ -1,0 +1,7 @@
+g3-k8-split-check.log:16 n=3 size=8 five_subsets=56 PASS
+g3-k8-split-check.log:19 n=3 size=8 five_subsets=56 PASS
+g4-k11-split-check.log:30 n=4 size=11 five_subsets=462 PASS
+g4-k11-split-check.log:33 n=4 size=11 five_subsets=462 PASS
+g4-k11-split-check.log:36 n=4 size=11 five_subsets=462 PASS
+g4-k11-split-check.log:39 n=4 size=11 five_subsets=462 PASS
+g4-k11-split-check.log:42 n=4 size=11 five_subsets=462 PASS
