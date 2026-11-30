@@ -1,0 +1,1528 @@
+COMMAND /mnt/data/nonplanar/search_prefix 5 18 1
+START 1:2:3
+SETUP n=5 triples=317750 bytes=635500000
+PART 1:2:3 EXHAUSTED nodes=197634
+COUNTS part=1:2:3 solutions=0 weighted=0 ms=403
+START 0:1:4
+PART 0:1:4 EXHAUSTED nodes=3894294
+COUNTS part=0:1:4 solutions=0 weighted=0 ms=14846
+START 1:3:5
+PART 1:3:5 EXHAUSTED nodes=522497
+COUNTS part=1:3:5 solutions=0 weighted=0 ms=2262
+START 0:3:6
+PART 0:3:6 EXHAUSTED nodes=3599754
+COUNTS part=0:3:6 solutions=0 weighted=0 ms=16052
+START 0:2:7
+PART 0:2:7 EXHAUSTED nodes=5896278
+COUNTS part=0:2:7 solutions=0 weighted=0 ms=30409
+START 0:3:9
+PART 0:3:9 EXHAUSTED nodes=1413132
+COUNTS part=0:3:9 solutions=0 weighted=0 ms=8336
+START 0:7:9
+PART 0:7:9 EXHAUSTED nodes=4813697
+COUNTS part=0:7:9 solutions=0 weighted=0 ms=23711
+START 1:2:10
+PART 1:2:10 EXHAUSTED nodes=240249
+COUNTS part=1:2:10 solutions=0 weighted=0 ms=933
+START 1:3:10
+PART 1:3:10 EXHAUSTED nodes=1408183
+COUNTS part=1:3:10 solutions=0 weighted=0 ms=5243
+START 1:8:10
+PART 1:8:10 EXHAUSTED nodes=315683
+COUNTS part=1:8:10 solutions=0 weighted=0 ms=1177
+START 1:9:10
+PART 1:9:10 EXHAUSTED nodes=1360320
+COUNTS part=1:9:10 solutions=0 weighted=0 ms=5311
+START 0:3:11
+PART 0:3:11 EXHAUSTED nodes=1175778
+COUNTS part=0:3:11 solutions=0 weighted=0 ms=8556
+START 0:7:11
+PART 0:7:11 EXHAUSTED nodes=637396
+COUNTS part=0:7:11 solutions=0 weighted=0 ms=2596
+START 1:2:11
+PART 1:2:11 EXHAUSTED nodes=795550
+COUNTS part=1:2:11 solutions=0 weighted=0 ms=3015
+START 1:7:11
+PART 1:7:11 EXHAUSTED nodes=510177
+COUNTS part=1:7:11 solutions=0 weighted=0 ms=1951
+START 1:9:11
+PART 1:9:11 EXHAUSTED nodes=1127847
+COUNTS part=1:9:11 solutions=0 weighted=0 ms=6963
+START 0:3:12
+PART 0:3:12 EXHAUSTED nodes=1193773
+COUNTS part=0:3:12 solutions=0 weighted=0 ms=6399
+START 0:8:12
+PART 0:8:12 EXHAUSTED nodes=529203
+COUNTS part=0:8:12 solutions=0 weighted=0 ms=1952
+START 1:2:12
+PART 1:2:12 EXHAUSTED nodes=901658
+COUNTS part=1:2:12 solutions=0 weighted=0 ms=5741
+START 1:10:12
+PART 1:10:12 EXHAUSTED nodes=1019211
+COUNTS part=1:10:12 solutions=0 weighted=0 ms=8552
+START 0:6:13
+PART 0:6:13 EXHAUSTED nodes=3516040
+COUNTS part=0:6:13 solutions=0 weighted=0 ms=26357
+START 0:6:14
+PART 0:6:14 EXHAUSTED nodes=4183458
+COUNTS part=0:6:14 solutions=0 weighted=0 ms=30436
+START 1:8:15
+PART 1:8:15 EXHAUSTED nodes=1394689
+COUNTS part=1:8:15 solutions=0 weighted=0 ms=7224
+START 0:7:16
+PART 0:7:16 EXHAUSTED nodes=803805
+COUNTS part=0:7:16 solutions=0 weighted=0 ms=3900
+START 1:6:16
+PART 1:6:16 EXHAUSTED nodes=762264
+COUNTS part=1:6:16 solutions=0 weighted=0 ms=3809
+START 1:13:16
+PART 1:13:16 EXHAUSTED nodes=24095
+COUNTS part=1:13:16 solutions=0 weighted=0 ms=425
+START 0:2:17
+PART 0:2:17 EXHAUSTED nodes=977391
+COUNTS part=0:2:17 solutions=0 weighted=0 ms=7577
+START 0:8:17
+PART 0:8:17 EXHAUSTED nodes=1785278
+COUNTS part=0:8:17 solutions=0 weighted=0 ms=15566
+START 0:9:18
+PART 0:9:18 EXHAUSTED nodes=990751
+COUNTS part=0:9:18 solutions=0 weighted=0 ms=2513
+START 1:8:18
+PART 1:8:18 EXHAUSTED nodes=832022
+COUNTS part=1:8:18 solutions=0 weighted=0 ms=3938
+START 0:6:19
+PART 0:6:19 EXHAUSTED nodes=4033095
+COUNTS part=0:6:19 solutions=0 weighted=0 ms=15997
+START 0:7:21
+PART 0:7:21 EXHAUSTED nodes=3231653
+COUNTS part=0:7:21 solutions=0 weighted=0 ms=11321
+START 0:4:22
+PART 0:4:22 EXHAUSTED nodes=303178
+COUNTS part=0:4:22 solutions=0 weighted=0 ms=984
+START 0:8:22
+PART 0:8:22 EXHAUSTED nodes=740341
+COUNTS part=0:8:22 solutions=0 weighted=0 ms=2624
+START 1:3:22
+PART 1:3:22 EXHAUSTED nodes=303990
+COUNTS part=1:3:22 solutions=0 weighted=0 ms=943
+START 1:8:22
+PART 1:8:22 EXHAUSTED nodes=1239456
+COUNTS part=1:8:22 solutions=0 weighted=0 ms=4247
+START 1:12:22
+PART 1:12:22 EXHAUSTED nodes=466426
+COUNTS part=1:12:22 solutions=0 weighted=0 ms=1482
+START 0:2:23
+PART 0:2:23 EXHAUSTED nodes=1433610
+COUNTS part=0:2:23 solutions=0 weighted=0 ms=4803
+START 1:2:23
+PART 1:2:23 EXHAUSTED nodes=394917
+COUNTS part=1:2:23 solutions=0 weighted=0 ms=1180
+START 1:8:23
+PART 1:8:23 EXHAUSTED nodes=402928
+COUNTS part=1:8:23 solutions=0 weighted=0 ms=1324
+START 1:10:23
+PART 1:10:23 EXHAUSTED nodes=678425
+COUNTS part=1:10:23 solutions=0 weighted=0 ms=2252
+START 0:1:24
+PART 0:1:24 EXHAUSTED nodes=321966
+COUNTS part=0:1:24 solutions=0 weighted=0 ms=994
+START 0:8:24
+PART 0:8:24 EXHAUSTED nodes=132576
+COUNTS part=0:8:24 solutions=0 weighted=0 ms=410
+START 1:5:25
+PART 1:5:25 EXHAUSTED nodes=1467
+COUNTS part=1:5:25 solutions=0 weighted=0 ms=4
+START 0:6:26
+PART 0:6:26 EXHAUSTED nodes=121245
+COUNTS part=0:6:26 solutions=0 weighted=0 ms=368
+START 1:6:26
+PART 1:6:26 EXHAUSTED nodes=50210
+COUNTS part=1:6:26 solutions=0 weighted=0 ms=156
+START 0:6:27
+PART 0:6:27 EXHAUSTED nodes=1034954
+COUNTS part=0:6:27 solutions=0 weighted=0 ms=3397
+START 1:6:28
+PART 1:6:28 EXHAUSTED nodes=448716
+COUNTS part=1:6:28 solutions=0 weighted=0 ms=1396
+START 1:8:28
+PART 1:8:28 EXHAUSTED nodes=58554
+COUNTS part=1:8:28 solutions=0 weighted=0 ms=170
+START 0:6:29
+PART 0:6:29 EXHAUSTED nodes=1691230
+COUNTS part=0:6:29 solutions=0 weighted=0 ms=5571
+START 1:3:30
+PART 1:3:30 EXHAUSTED nodes=83604
+COUNTS part=1:3:30 solutions=0 weighted=0 ms=255
+START 1:7:30
+PART 1:7:30 EXHAUSTED nodes=293827
+COUNTS part=1:7:30 solutions=0 weighted=0 ms=1017
+START 1:11:30
+PART 1:11:30 EXHAUSTED nodes=240431
+COUNTS part=1:11:30 solutions=0 weighted=0 ms=979
+START 1:16:30
+PART 1:16:30 EXHAUSTED nodes=71155
+COUNTS part=1:16:30 solutions=0 weighted=0 ms=254
+START 0:1:31
+PART 0:1:31 EXHAUSTED nodes=221512
+COUNTS part=0:1:31 solutions=0 weighted=0 ms=895
+START 0:6:31
+PART 0:6:31 EXHAUSTED nodes=407017
+COUNTS part=0:6:31 solutions=0 weighted=0 ms=1837
+START 0:9:31
+PART 0:9:31 EXHAUSTED nodes=715713
+COUNTS part=0:9:31 solutions=0 weighted=0 ms=2927
+START 1:10:31
+PART 1:10:31 EXHAUSTED nodes=371351
+COUNTS part=1:10:31 solutions=0 weighted=0 ms=1302
+START 1:13:31
+PART 1:13:31 EXHAUSTED nodes=135183
+COUNTS part=1:13:31 solutions=0 weighted=0 ms=413
+START 1:17:31
+PART 1:17:31 EXHAUSTED nodes=135259
+COUNTS part=1:17:31 solutions=0 weighted=0 ms=412
+START 0:4:32
+PART 0:4:32 EXHAUSTED nodes=88691
+COUNTS part=0:4:32 solutions=0 weighted=0 ms=269
+START 0:7:32
+PART 0:7:32 EXHAUSTED nodes=781548
+COUNTS part=0:7:32 solutions=0 weighted=0 ms=2515
+START 1:9:32
+PART 1:9:32 EXHAUSTED nodes=435833
+COUNTS part=1:9:32 solutions=0 weighted=0 ms=1375
+START 1:12:32
+PART 1:12:32 EXHAUSTED nodes=153332
+COUNTS part=1:12:32 solutions=0 weighted=0 ms=491
+START 0:2:33
+PART 0:2:33 EXHAUSTED nodes=118802
+COUNTS part=0:2:33 solutions=0 weighted=0 ms=375
+START 0:9:33
+PART 0:9:33 EXHAUSTED nodes=559533
+COUNTS part=0:9:33 solutions=0 weighted=0 ms=1823
+START 1:9:33
+PART 1:9:33 EXHAUSTED nodes=421983
+COUNTS part=1:9:33 solutions=0 weighted=0 ms=1337
+START 0:3:34
+PART 0:3:34 EXHAUSTED nodes=47363
+COUNTS part=0:3:34 solutions=0 weighted=0 ms=140
+START 0:8:34
+PART 0:8:34 EXHAUSTED nodes=342198
+COUNTS part=0:8:34 solutions=0 weighted=0 ms=1121
+START 1:2:34
+PART 1:2:34 EXHAUSTED nodes=16428
+COUNTS part=1:2:34 solutions=0 weighted=0 ms=53
+START 1:5:34
+PART 1:5:34 EXHAUSTED nodes=250421
+COUNTS part=1:5:34 solutions=0 weighted=0 ms=805
+START 1:10:34
+PART 1:10:34 EXHAUSTED nodes=294549
+COUNTS part=1:10:34 solutions=0 weighted=0 ms=983
+START 1:17:34
+PART 1:17:34 EXHAUSTED nodes=108598
+COUNTS part=1:17:34 solutions=0 weighted=0 ms=320
+START 0:4:35
+PART 0:4:35 EXHAUSTED nodes=225244
+COUNTS part=0:4:35 solutions=0 weighted=0 ms=660
+START 1:7:35
+PART 1:7:35 EXHAUSTED nodes=254422
+COUNTS part=1:7:35 solutions=0 weighted=0 ms=884
+START 1:11:35
+PART 1:11:35 EXHAUSTED nodes=126719
+COUNTS part=1:11:35 solutions=0 weighted=0 ms=381
+START 1:12:35
+PART 1:12:35 EXHAUSTED nodes=139585
+COUNTS part=1:12:35 solutions=0 weighted=0 ms=414
+START 0:2:36
+PART 0:2:36 EXHAUSTED nodes=214977
+COUNTS part=0:2:36 solutions=0 weighted=0 ms=621
+START 0:9:36
+PART 0:9:36 EXHAUSTED nodes=470410
+COUNTS part=0:9:36 solutions=0 weighted=0 ms=1434
+START 1:8:36
+PART 1:8:36 EXHAUSTED nodes=317886
+COUNTS part=1:8:36 solutions=0 weighted=0 ms=995
+START 1:12:36
+PART 1:12:36 EXHAUSTED nodes=112058
+COUNTS part=1:12:36 solutions=0 weighted=0 ms=335
+START 0:1:37
+PART 0:1:37 EXHAUSTED nodes=142129
+COUNTS part=0:1:37 solutions=0 weighted=0 ms=403
+START 0:7:37
+PART 0:7:37 EXHAUSTED nodes=599646
+COUNTS part=0:7:37 solutions=0 weighted=0 ms=1967
+START 1:9:37
+PART 1:9:37 EXHAUSTED nodes=312536
+COUNTS part=1:9:37 solutions=0 weighted=0 ms=1032
+START 1:16:37
+PART 1:16:37 EXHAUSTED nodes=47184
+COUNTS part=1:16:37 solutions=0 weighted=0 ms=137
+START 0:2:38
+PART 0:2:38 EXHAUSTED nodes=118755
+COUNTS part=0:2:38 solutions=0 weighted=0 ms=323
+START 0:9:38
+PART 0:9:38 EXHAUSTED nodes=369218
+COUNTS part=0:9:38 solutions=0 weighted=0 ms=1124
+START 1:8:38
+PART 1:8:38 EXHAUSTED nodes=276887
+COUNTS part=1:8:38 solutions=0 weighted=0 ms=904
+START 1:12:38
+PART 1:12:38 EXHAUSTED nodes=90595
+COUNTS part=1:12:38 solutions=0 weighted=0 ms=261
+START 1:17:38
+PART 1:17:38 EXHAUSTED nodes=57016
+COUNTS part=1:17:38 solutions=0 weighted=0 ms=169
+START 0:6:39
+PART 0:6:39 EXHAUSTED nodes=426054
+COUNTS part=0:6:39 solutions=0 weighted=0 ms=1312
+START 1:10:39
+PART 1:10:39 EXHAUSTED nodes=206138
+COUNTS part=1:10:39 solutions=0 weighted=0 ms=628
+START 1:14:39
+PART 1:14:39 EXHAUSTED nodes=78228
+COUNTS part=1:14:39 solutions=0 weighted=0 ms=224
+START 0:4:40
+PART 0:4:40 EXHAUSTED nodes=59840
+COUNTS part=0:4:40 solutions=0 weighted=0 ms=154
+START 1:3:40
+PART 1:3:40 EXHAUSTED nodes=48388
+COUNTS part=1:3:40 solutions=0 weighted=0 ms=130
+START 1:7:40
+PART 1:7:40 EXHAUSTED nodes=223137
+COUNTS part=1:7:40 solutions=0 weighted=0 ms=752
+START 1:10:40
+PART 1:10:40 EXHAUSTED nodes=56247
+COUNTS part=1:10:40 solutions=0 weighted=0 ms=158
+START 1:12:40
+PART 1:12:40 EXHAUSTED nodes=86063
+COUNTS part=1:12:40 solutions=0 weighted=0 ms=258
+START 1:14:40
+PART 1:14:40 EXHAUSTED nodes=86454
+COUNTS part=1:14:40 solutions=0 weighted=0 ms=251
+START 0:8:41
+PART 0:8:41 EXHAUSTED nodes=336279
+COUNTS part=0:8:41 solutions=0 weighted=0 ms=1011
+START 1:11:41
+PART 1:11:41 EXHAUSTED nodes=61298
+COUNTS part=1:11:41 solutions=0 weighted=0 ms=189
+START 1:12:41
+PART 1:12:41 EXHAUSTED nodes=66346
+COUNTS part=1:12:41 solutions=0 weighted=0 ms=188
+START 1:14:41
+PART 1:14:41 EXHAUSTED nodes=62713
+COUNTS part=1:14:41 solutions=0 weighted=0 ms=180
+START 0:3:42
+PART 0:3:42 EXHAUSTED nodes=34076
+COUNTS part=0:3:42 solutions=0 weighted=0 ms=94
+START 1:2:42
+PART 1:2:42 EXHAUSTED nodes=15061
+COUNTS part=1:2:42 solutions=0 weighted=0 ms=37
+START 1:3:42
+PART 1:3:42 EXHAUSTED nodes=6218
+COUNTS part=1:3:42 solutions=0 weighted=0 ms=15
+START 1:6:42
+PART 1:6:42 EXHAUSTED nodes=144036
+COUNTS part=1:6:42 solutions=0 weighted=0 ms=447
+START 1:7:42
+PART 1:7:42 EXHAUSTED nodes=163001
+COUNTS part=1:7:42 solutions=0 weighted=0 ms=475
+START 1:10:42
+PART 1:10:42 EXHAUSTED nodes=148757
+COUNTS part=1:10:42 solutions=0 weighted=0 ms=434
+START 1:13:42
+PART 1:13:42 EXHAUSTED nodes=42157
+COUNTS part=1:13:42 solutions=0 weighted=0 ms=118
+START 0:1:43
+PART 0:1:43 EXHAUSTED nodes=31410
+COUNTS part=0:1:43 solutions=0 weighted=0 ms=77
+START 0:6:43
+PART 0:6:43 EXHAUSTED nodes=196159
+COUNTS part=0:6:43 solutions=0 weighted=0 ms=582
+START 1:2:43
+PART 1:2:43 EXHAUSTED nodes=11764
+COUNTS part=1:2:43 solutions=0 weighted=0 ms=30
+START 1:5:43
+PART 1:5:43 EXHAUSTED nodes=64848
+COUNTS part=1:5:43 solutions=0 weighted=0 ms=194
+START 1:7:43
+PART 1:7:43 EXHAUSTED nodes=145938
+COUNTS part=1:7:43 solutions=0 weighted=0 ms=414
+START 1:11:43
+PART 1:11:43 EXHAUSTED nodes=104496
+COUNTS part=1:11:43 solutions=0 weighted=0 ms=298
+START 0:2:44
+PART 0:2:44 EXHAUSTED nodes=31443
+COUNTS part=0:2:44 solutions=0 weighted=0 ms=82
+START 0:9:44
+PART 0:9:44 EXHAUSTED nodes=153037
+COUNTS part=0:9:44 solutions=0 weighted=0 ms=426
+START 1:2:44
+PART 1:2:44 EXHAUSTED nodes=10515
+COUNTS part=1:2:44 solutions=0 weighted=0 ms=30
+START 1:5:44
+PART 1:5:44 EXHAUSTED nodes=131950
+COUNTS part=1:5:44 solutions=0 weighted=0 ms=370
+START 1:7:44
+PART 1:7:44 EXHAUSTED nodes=192976
+COUNTS part=1:7:44 solutions=0 weighted=0 ms=569
+START 1:12:44
+PART 1:12:44 EXHAUSTED nodes=63088
+COUNTS part=1:12:44 solutions=0 weighted=0 ms=173
+START 1:16:44
+PART 1:16:44 EXHAUSTED nodes=17137
+COUNTS part=1:16:44 solutions=0 weighted=0 ms=46
+START 0:2:45
+PART 0:2:45 EXHAUSTED nodes=22047
+COUNTS part=0:2:45 solutions=0 weighted=0 ms=53
+START 0:7:45
+PART 0:7:45 EXHAUSTED nodes=386934
+COUNTS part=0:7:45 solutions=0 weighted=0 ms=1214
+START 0:9:46
+PART 0:9:46 EXHAUSTED nodes=183805
+COUNTS part=0:9:46 solutions=0 weighted=0 ms=597
+START 1:8:46
+PART 1:8:46 EXHAUSTED nodes=144998
+COUNTS part=1:8:46 solutions=0 weighted=0 ms=417
+START 1:12:46
+PART 1:12:46 EXHAUSTED nodes=57586
+COUNTS part=1:12:46 solutions=0 weighted=0 ms=164
+START 1:14:46
+PART 1:14:46 EXHAUSTED nodes=49562
+COUNTS part=1:14:46 solutions=0 weighted=0 ms=134
+START 0:9:47
+PART 0:9:47 EXHAUSTED nodes=153232
+COUNTS part=0:9:47 solutions=0 weighted=0 ms=433
+START 1:7:47
+PART 1:7:47 EXHAUSTED nodes=93675
+COUNTS part=1:7:47 solutions=0 weighted=0 ms=275
+START 1:11:47
+PART 1:11:47 EXHAUSTED nodes=54529
+COUNTS part=1:11:47 solutions=0 weighted=0 ms=154
+START 1:14:47
+PART 1:14:47 EXHAUSTED nodes=33680
+COUNTS part=1:14:47 solutions=0 weighted=0 ms=84
+START 1:2:48
+PART 1:2:48 EXHAUSTED nodes=1290
+COUNTS part=1:2:48 solutions=0 weighted=0 ms=3
+START 1:6:48
+PART 1:6:48 EXHAUSTED nodes=117739
+COUNTS part=1:6:48 solutions=0 weighted=0 ms=324
+START 1:7:48
+PART 1:7:48 EXHAUSTED nodes=102757
+COUNTS part=1:7:48 solutions=0 weighted=0 ms=282
+START 1:11:48
+PART 1:11:48 EXHAUSTED nodes=66737
+COUNTS part=1:11:48 solutions=0 weighted=0 ms=179
+START 1:13:48
+PART 1:13:48 EXHAUSTED nodes=20879
+COUNTS part=1:13:48 solutions=0 weighted=0 ms=58
+START 1:17:48
+PART 1:17:48 EXHAUSTED nodes=23445
+COUNTS part=1:17:48 solutions=0 weighted=0 ms=60
+START 0:8:49
+PART 0:8:49 EXHAUSTED nodes=166370
+COUNTS part=0:8:49 solutions=0 weighted=0 ms=488
+START 1:8:49
+PART 1:8:49 EXHAUSTED nodes=83901
+COUNTS part=1:8:49 solutions=0 weighted=0 ms=240
+START 1:9:49
+PART 1:9:49 EXHAUSTED nodes=2686
+COUNTS part=1:9:49 solutions=0 weighted=0 ms=9
+START 1:10:49
+PART 1:10:49 EXHAUSTED nodes=38789
+COUNTS part=1:10:49 solutions=0 weighted=0 ms=103
+START 1:13:49
+PART 1:13:49 EXHAUSTED nodes=12795
+COUNTS part=1:13:49 solutions=0 weighted=0 ms=27
+START 1:5:50
+PART 1:5:50 EXHAUSTED nodes=15736
+COUNTS part=1:5:50 solutions=0 weighted=0 ms=51
+START 1:9:50
+PART 1:9:50 EXHAUSTED nodes=61444
+COUNTS part=1:9:50 solutions=0 weighted=0 ms=181
+START 1:8:51
+PART 1:8:51 EXHAUSTED nodes=40294
+COUNTS part=1:8:51 solutions=0 weighted=0 ms=115
+START 1:11:51
+PART 1:11:51 EXHAUSTED nodes=549
+COUNTS part=1:11:51 solutions=0 weighted=0 ms=1
+START 0:6:52
+PART 0:6:52 EXHAUSTED nodes=65986
+COUNTS part=0:6:52 solutions=0 weighted=0 ms=196
+START 1:5:52
+PART 1:5:52 EXHAUSTED nodes=27484
+COUNTS part=1:5:52 solutions=0 weighted=0 ms=73
+START 1:8:52
+PART 1:8:52 EXHAUSTED nodes=39283
+COUNTS part=1:8:52 solutions=0 weighted=0 ms=100
+START 1:11:52
+PART 1:11:52 EXHAUSTED nodes=37166
+COUNTS part=1:11:52 solutions=0 weighted=0 ms=103
+START 0:9:53
+PART 0:9:53 EXHAUSTED nodes=66834
+COUNTS part=0:9:53 solutions=0 weighted=0 ms=266
+START 1:7:53
+PART 1:7:53 EXHAUSTED nodes=19256
+COUNTS part=1:7:53 solutions=0 weighted=0 ms=49
+START 1:8:53
+PART 1:8:53 EXHAUSTED nodes=26068
+COUNTS part=1:8:53 solutions=0 weighted=0 ms=69
+START 1:12:53
+PART 1:12:53 EXHAUSTED nodes=17284
+COUNTS part=1:12:53 solutions=0 weighted=0 ms=45
+START 0:7:54
+PART 0:7:54 EXHAUSTED nodes=100445
+COUNTS part=0:7:54 solutions=0 weighted=0 ms=282
+START 1:7:54
+PART 1:7:54 EXHAUSTED nodes=46522
+COUNTS part=1:7:54 solutions=0 weighted=0 ms=127
+START 1:10:54
+PART 1:10:54 EXHAUSTED nodes=19477
+COUNTS part=1:10:54 solutions=0 weighted=0 ms=52
+START 1:12:54
+PART 1:12:54 EXHAUSTED nodes=32489
+COUNTS part=1:12:54 solutions=0 weighted=0 ms=88
+START 1:7:55
+PART 1:7:55 EXHAUSTED nodes=16249
+COUNTS part=1:7:55 solutions=0 weighted=0 ms=39
+START 1:9:55
+PART 1:9:55 EXHAUSTED nodes=25544
+COUNTS part=1:9:55 solutions=0 weighted=0 ms=74
+START 1:12:55
+PART 1:12:55 EXHAUSTED nodes=21084
+COUNTS part=1:12:55 solutions=0 weighted=0 ms=51
+START 1:16:55
+PART 1:16:55 EXHAUSTED nodes=9623
+COUNTS part=1:16:55 solutions=0 weighted=0 ms=23
+START 0:6:56
+PART 0:6:56 EXHAUSTED nodes=27661
+COUNTS part=0:6:56 solutions=0 weighted=0 ms=76
+START 1:5:56
+PART 1:5:56 EXHAUSTED nodes=7083
+COUNTS part=1:5:56 solutions=0 weighted=0 ms=18
+START 1:6:56
+PART 1:6:56 EXHAUSTED nodes=35547
+COUNTS part=1:6:56 solutions=0 weighted=0 ms=91
+START 1:8:56
+PART 1:8:56 EXHAUSTED nodes=20740
+COUNTS part=1:8:56 solutions=0 weighted=0 ms=58
+START 1:10:56
+PART 1:10:56 EXHAUSTED nodes=20627
+COUNTS part=1:10:56 solutions=0 weighted=0 ms=55
+START 1:12:56
+PART 1:12:56 EXHAUSTED nodes=15887
+COUNTS part=1:12:56 solutions=0 weighted=0 ms=40
+START 1:16:56
+PART 1:16:56 EXHAUSTED nodes=5432
+COUNTS part=1:16:56 solutions=0 weighted=0 ms=14
+START 0:7:57
+PART 0:7:57 EXHAUSTED nodes=66332
+COUNTS part=0:7:57 solutions=0 weighted=0 ms=176
+START 1:6:57
+PART 1:6:57 EXHAUSTED nodes=27617
+COUNTS part=1:6:57 solutions=0 weighted=0 ms=72
+START 1:10:57
+PART 1:10:57 EXHAUSTED nodes=20892
+COUNTS part=1:10:57 solutions=0 weighted=0 ms=50
+START 1:12:57
+PART 1:12:57 EXHAUSTED nodes=18475
+COUNTS part=1:12:57 solutions=0 weighted=0 ms=43
+START 1:17:57
+PART 1:17:57 EXHAUSTED nodes=9353
+COUNTS part=1:17:57 solutions=0 weighted=0 ms=20
+START 0:8:58
+PART 0:8:58 EXHAUSTED nodes=46055
+COUNTS part=0:8:58 solutions=0 weighted=0 ms=122
+START 1:7:58
+PART 1:7:58 EXHAUSTED nodes=17678
+COUNTS part=1:7:58 solutions=0 weighted=0 ms=50
+START 1:10:58
+PART 1:10:58 EXHAUSTED nodes=14406
+COUNTS part=1:10:58 solutions=0 weighted=0 ms=33
+START 1:11:58
+PART 1:11:58 EXHAUSTED nodes=19273
+COUNTS part=1:11:58 solutions=0 weighted=0 ms=47
+START 1:14:58
+PART 1:14:58 EXHAUSTED nodes=11267
+COUNTS part=1:14:58 solutions=0 weighted=0 ms=31
+START 0:6:59
+PART 0:6:59 EXHAUSTED nodes=35855
+COUNTS part=0:6:59 solutions=0 weighted=0 ms=93
+START 1:5:59
+PART 1:5:59 EXHAUSTED nodes=4145
+COUNTS part=1:5:59 solutions=0 weighted=0 ms=10
+START 1:7:59
+PART 1:7:59 EXHAUSTED nodes=9942
+COUNTS part=1:7:59 solutions=0 weighted=0 ms=24
+START 1:8:59
+PART 1:8:59 EXHAUSTED nodes=12756
+COUNTS part=1:8:59 solutions=0 weighted=0 ms=35
+START 1:10:59
+PART 1:10:59 EXHAUSTED nodes=11416
+COUNTS part=1:10:59 solutions=0 weighted=0 ms=24
+START 1:12:59
+PART 1:12:59 EXHAUSTED nodes=11580
+COUNTS part=1:12:59 solutions=0 weighted=0 ms=26
+START 1:16:59
+PART 1:16:59 EXHAUSTED nodes=4810
+COUNTS part=1:16:59 solutions=0 weighted=0 ms=12
+START 0:1:60
+PART 0:1:60 EXHAUSTED nodes=1339
+COUNTS part=0:1:60 solutions=0 weighted=0 ms=3
+START 0:2:60
+PART 0:2:60 EXHAUSTED nodes=1129
+COUNTS part=0:2:60 solutions=0 weighted=0 ms=2
+START 0:3:60
+PART 0:3:60 EXHAUSTED nodes=899
+COUNTS part=0:3:60 solutions=0 weighted=0 ms=1
+START 0:7:60
+PART 0:7:60 EXHAUSTED nodes=37297
+COUNTS part=0:7:60 solutions=0 weighted=0 ms=102
+START 1:8:60
+PART 1:8:60 EXHAUSTED nodes=20773
+COUNTS part=1:8:60 solutions=0 weighted=0 ms=55
+START 1:12:60
+PART 1:12:60 EXHAUSTED nodes=6044
+COUNTS part=1:12:60 solutions=0 weighted=0 ms=15
+START 1:13:60
+PART 1:13:60 EXHAUSTED nodes=6982
+COUNTS part=1:13:60 solutions=0 weighted=0 ms=15
+START 1:17:60
+PART 1:17:60 EXHAUSTED nodes=8604
+COUNTS part=1:17:60 solutions=0 weighted=0 ms=21
+START 1:2:61
+PART 1:2:61 EXHAUSTED nodes=317
+COUNTS part=1:2:61 solutions=0 weighted=0 ms=0
+START 1:3:61
+PART 1:3:61 EXHAUSTED nodes=384
+COUNTS part=1:3:61 solutions=0 weighted=0 ms=1
+START 1:6:61
+PART 1:6:61 EXHAUSTED nodes=12642
+COUNTS part=1:6:61 solutions=0 weighted=0 ms=29
+START 1:7:61
+PART 1:7:61 EXHAUSTED nodes=13286
+COUNTS part=1:7:61 solutions=0 weighted=0 ms=30
+START 1:8:61
+PART 1:8:61 EXHAUSTED nodes=14911
+COUNTS part=1:8:61 solutions=0 weighted=0 ms=35
+START 1:11:61
+PART 1:11:61 EXHAUSTED nodes=12556
+COUNTS part=1:11:61 solutions=0 weighted=0 ms=32
+START 1:16:61
+PART 1:16:61 EXHAUSTED nodes=3781
+COUNTS part=1:16:61 solutions=0 weighted=0 ms=8
+START 0:3:62
+PART 0:3:62 EXHAUSTED nodes=675
+COUNTS part=0:3:62 solutions=0 weighted=0 ms=1
+START 0:6:62
+PART 0:6:62 EXHAUSTED nodes=9493
+COUNTS part=0:6:62 solutions=0 weighted=0 ms=24
+START 0:9:62
+PART 0:9:62 EXHAUSTED nodes=21239
+COUNTS part=0:9:62 solutions=0 weighted=0 ms=53
+START 1:8:62
+PART 1:8:62 EXHAUSTED nodes=16424
+COUNTS part=1:8:62 solutions=0 weighted=0 ms=37
+START 1:11:62
+PART 1:11:62 EXHAUSTED nodes=12582
+COUNTS part=1:11:62 solutions=0 weighted=0 ms=27
+START 1:17:62
+PART 1:17:62 EXHAUSTED nodes=6539
+COUNTS part=1:17:62 solutions=0 weighted=0 ms=14
+START 0:9:63
+PART 0:9:63 EXHAUSTED nodes=21118
+COUNTS part=0:9:63 solutions=0 weighted=0 ms=55
+START 1:2:63
+PART 1:2:63 EXHAUSTED nodes=224
+COUNTS part=1:2:63 solutions=0 weighted=0 ms=1
+START 1:5:63
+PART 1:5:63 EXHAUSTED nodes=5345
+COUNTS part=1:5:63 solutions=0 weighted=0 ms=13
+START 1:8:63
+PART 1:8:63 EXHAUSTED nodes=14395
+COUNTS part=1:8:63 solutions=0 weighted=0 ms=32
+START 1:12:63
+PART 1:12:63 EXHAUSTED nodes=8576
+COUNTS part=1:12:63 solutions=0 weighted=0 ms=21
+START 1:17:63
+PART 1:17:63 EXHAUSTED nodes=5583
+COUNTS part=1:17:63 solutions=0 weighted=0 ms=13
+START 0:8:64
+PART 0:8:64 EXHAUSTED nodes=12054
+COUNTS part=0:8:64 solutions=0 weighted=0 ms=28
+START 1:6:64
+PART 1:6:64 EXHAUSTED nodes=12550
+COUNTS part=1:6:64 solutions=0 weighted=0 ms=26
+START 1:11:64
+PART 1:11:64 EXHAUSTED nodes=12426
+COUNTS part=1:11:64 solutions=0 weighted=0 ms=28
+START 1:2:65
+PART 1:2:65 EXHAUSTED nodes=182
+COUNTS part=1:2:65 solutions=0 weighted=0 ms=0
+START 1:3:65
+PART 1:3:65 EXHAUSTED nodes=261
+COUNTS part=1:3:65 solutions=0 weighted=0 ms=0
+START 1:6:65
+PART 1:6:65 EXHAUSTED nodes=7603
+COUNTS part=1:6:65 solutions=0 weighted=0 ms=17
+START 1:7:65
+PART 1:7:65 EXHAUSTED nodes=8734
+COUNTS part=1:7:65 solutions=0 weighted=0 ms=18
+START 1:9:65
+PART 1:9:65 EXHAUSTED nodes=5566
+COUNTS part=1:9:65 solutions=0 weighted=0 ms=11
+START 1:10:65
+PART 1:10:65 EXHAUSTED nodes=3531
+COUNTS part=1:10:65 solutions=0 weighted=0 ms=7
+START 1:12:65
+PART 1:12:65 EXHAUSTED nodes=5570
+COUNTS part=1:12:65 solutions=0 weighted=0 ms=11
+START 1:17:65
+PART 1:17:65 EXHAUSTED nodes=2534
+COUNTS part=1:17:65 solutions=0 weighted=0 ms=5
+START 0:9:66
+PART 0:9:66 EXHAUSTED nodes=14723
+COUNTS part=0:9:66 solutions=0 weighted=0 ms=43
+START 1:9:66
+PART 1:9:66 EXHAUSTED nodes=8412
+COUNTS part=1:9:66 solutions=0 weighted=0 ms=17
+START 1:11:66
+PART 1:11:66 EXHAUSTED nodes=6454
+COUNTS part=1:11:66 solutions=0 weighted=0 ms=13
+START 1:16:66
+PART 1:16:66 EXHAUSTED nodes=3282
+COUNTS part=1:16:66 solutions=0 weighted=0 ms=8
+START 0:9:67
+PART 0:9:67 EXHAUSTED nodes=11174
+COUNTS part=0:9:67 solutions=0 weighted=0 ms=27
+START 1:8:67
+PART 1:8:67 EXHAUSTED nodes=8899
+COUNTS part=1:8:67 solutions=0 weighted=0 ms=23
+START 1:14:67
+PART 1:14:67 EXHAUSTED nodes=3967
+COUNTS part=1:14:67 solutions=0 weighted=0 ms=8
+START 0:8:68
+PART 0:8:68 EXHAUSTED nodes=9674
+COUNTS part=0:8:68 solutions=0 weighted=0 ms=23
+START 1:6:68
+PART 1:6:68 EXHAUSTED nodes=10063
+COUNTS part=1:6:68 solutions=0 weighted=0 ms=24
+START 1:10:68
+PART 1:10:68 EXHAUSTED nodes=4465
+COUNTS part=1:10:68 solutions=0 weighted=0 ms=9
+START 1:14:68
+PART 1:14:68 EXHAUSTED nodes=3446
+COUNTS part=1:14:68 solutions=0 weighted=0 ms=7
+START 0:8:69
+PART 0:8:69 EXHAUSTED nodes=10205
+COUNTS part=0:8:69 solutions=0 weighted=0 ms=23
+START 1:7:69
+PART 1:7:69 EXHAUSTED nodes=7183
+COUNTS part=1:7:69 solutions=0 weighted=0 ms=16
+START 1:11:69
+PART 1:11:69 EXHAUSTED nodes=3647
+COUNTS part=1:11:69 solutions=0 weighted=0 ms=8
+START 0:9:70
+PART 0:9:70 EXHAUSTED nodes=7543
+COUNTS part=0:9:70 solutions=0 weighted=0 ms=18
+START 1:8:70
+PART 1:8:70 EXHAUSTED nodes=5188
+COUNTS part=1:8:70 solutions=0 weighted=0 ms=11
+START 1:10:70
+PART 1:10:70 EXHAUSTED nodes=1218
+COUNTS part=1:10:70 solutions=0 weighted=0 ms=2
+START 1:13:70
+PART 1:13:70 EXHAUSTED nodes=1665
+COUNTS part=1:13:70 solutions=0 weighted=0 ms=3
+START 1:16:70
+PART 1:16:70 EXHAUSTED nodes=572
+COUNTS part=1:16:70 solutions=0 weighted=0 ms=1
+START 0:1:71
+PART 0:1:71 EXHAUSTED nodes=32
+COUNTS part=0:1:71 solutions=0 weighted=0 ms=0
+START 0:2:71
+PART 0:2:71 EXHAUSTED nodes=74
+COUNTS part=0:2:71 solutions=0 weighted=0 ms=0
+START 0:3:71
+PART 0:3:71 EXHAUSTED nodes=1
+COUNTS part=0:3:71 solutions=0 weighted=0 ms=0
+START 0:4:71
+PART 0:4:71 EXHAUSTED nodes=11
+COUNTS part=0:4:71 solutions=0 weighted=0 ms=0
+START 0:7:71
+PART 0:7:71 EXHAUSTED nodes=10430
+COUNTS part=0:7:71 solutions=0 weighted=0 ms=24
+START 1:14:71
+PART 1:14:71 EXHAUSTED nodes=1132
+COUNTS part=1:14:71 solutions=0 weighted=0 ms=2
+START 0:9:72
+PART 0:9:72 EXHAUSTED nodes=4853
+COUNTS part=0:9:72 solutions=0 weighted=0 ms=10
+START 1:8:72
+PART 1:8:72 EXHAUSTED nodes=3202
+COUNTS part=1:8:72 solutions=0 weighted=0 ms=6
+START 1:10:72
+PART 1:10:72 EXHAUSTED nodes=2009
+COUNTS part=1:10:72 solutions=0 weighted=0 ms=4
+START 1:14:72
+PART 1:14:72 EXHAUSTED nodes=1246
+COUNTS part=1:14:72 solutions=0 weighted=0 ms=2
+START 0:8:73
+PART 0:8:73 EXHAUSTED nodes=7035
+COUNTS part=0:8:73 solutions=0 weighted=0 ms=18
+START 0:7:74
+PART 0:7:74 EXHAUSTED nodes=10249
+COUNTS part=0:7:74 solutions=0 weighted=0 ms=22
+START 1:14:74
+PART 1:14:74 EXHAUSTED nodes=195
+COUNTS part=1:14:74 solutions=0 weighted=0 ms=0
+START 1:16:74
+PART 1:16:74 EXHAUSTED nodes=549
+COUNTS part=1:16:74 solutions=0 weighted=0 ms=1
+START 1:5:75
+PART 1:5:75 EXHAUSTED nodes=138
+COUNTS part=1:5:75 solutions=0 weighted=0 ms=0
+START 1:7:75
+PART 1:7:75 EXHAUSTED nodes=886
+COUNTS part=1:7:75 solutions=0 weighted=0 ms=1
+START 0:7:76
+PART 0:7:76 EXHAUSTED nodes=3984
+COUNTS part=0:7:76 solutions=0 weighted=0 ms=8
+START 0:9:77
+PART 0:9:77 EXHAUSTED nodes=1959
+COUNTS part=0:9:77 solutions=0 weighted=0 ms=3
+START 1:8:77
+PART 1:8:77 EXHAUSTED nodes=906
+COUNTS part=1:8:77 solutions=0 weighted=0 ms=1
+START 1:13:77
+PART 1:13:77 EXHAUSTED nodes=607
+COUNTS part=1:13:77 solutions=0 weighted=0 ms=1
+START 0:9:78
+PART 0:9:78 EXHAUSTED nodes=1326
+COUNTS part=0:9:78 solutions=0 weighted=0 ms=2
+START 1:7:78
+PART 1:7:78 EXHAUSTED nodes=825
+COUNTS part=1:7:78 solutions=0 weighted=0 ms=1
+START 1:10:78
+PART 1:10:78 EXHAUSTED nodes=482
+COUNTS part=1:10:78 solutions=0 weighted=0 ms=0
+START 1:14:78
+PART 1:14:78 EXHAUSTED nodes=571
+COUNTS part=1:14:78 solutions=0 weighted=0 ms=2
+START 0:9:79
+PART 0:9:79 EXHAUSTED nodes=1291
+COUNTS part=0:9:79 solutions=0 weighted=0 ms=3
+START 0:8:80
+PART 0:8:80 EXHAUSTED nodes=1
+COUNTS part=0:8:80 solutions=0 weighted=0 ms=0
+START 1:6:80
+PART 1:6:80 EXHAUSTED nodes=635
+COUNTS part=1:6:80 solutions=0 weighted=0 ms=1
+START 1:8:80
+PART 1:8:80 EXHAUSTED nodes=209
+COUNTS part=1:8:80 solutions=0 weighted=0 ms=0
+START 1:11:80
+PART 1:11:80 EXHAUSTED nodes=619
+COUNTS part=1:11:80 solutions=0 weighted=0 ms=1
+START 1:16:80
+PART 1:16:80 EXHAUSTED nodes=434
+COUNTS part=1:16:80 solutions=0 weighted=0 ms=0
+START 0:8:81
+PART 0:8:81 EXHAUSTED nodes=995
+COUNTS part=0:8:81 solutions=0 weighted=0 ms=1
+START 1:11:81
+PART 1:11:81 EXHAUSTED nodes=384
+COUNTS part=1:11:81 solutions=0 weighted=0 ms=0
+START 1:14:81
+PART 1:14:81 EXHAUSTED nodes=313
+COUNTS part=1:14:81 solutions=0 weighted=0 ms=0
+START 1:17:81
+PART 1:17:81 EXHAUSTED nodes=511
+COUNTS part=1:17:81 solutions=0 weighted=0 ms=0
+START 0:9:82
+PART 0:9:82 EXHAUSTED nodes=642
+COUNTS part=0:9:82 solutions=0 weighted=0 ms=0
+START 1:7:82
+PART 1:7:82 EXHAUSTED nodes=387
+COUNTS part=1:7:82 solutions=0 weighted=0 ms=0
+START 1:8:82
+PART 1:8:82 EXHAUSTED nodes=529
+COUNTS part=1:8:82 solutions=0 weighted=0 ms=1
+START 1:12:82
+PART 1:12:82 EXHAUSTED nodes=469
+COUNTS part=1:12:82 solutions=0 weighted=0 ms=1
+START 1:16:82
+PART 1:16:82 EXHAUSTED nodes=254
+COUNTS part=1:16:82 solutions=0 weighted=0 ms=0
+START 0:6:83
+PART 0:6:83 EXHAUSTED nodes=403
+COUNTS part=0:6:83 solutions=0 weighted=0 ms=0
+START 0:9:83
+PART 0:9:83 EXHAUSTED nodes=663
+COUNTS part=0:9:83 solutions=0 weighted=0 ms=1
+START 1:10:83
+PART 1:10:83 EXHAUSTED nodes=215
+COUNTS part=1:10:83 solutions=0 weighted=0 ms=0
+START 1:13:83
+PART 1:13:83 EXHAUSTED nodes=337
+COUNTS part=1:13:83 solutions=0 weighted=0 ms=0
+START 0:6:84
+PART 0:6:84 EXHAUSTED nodes=174
+COUNTS part=0:6:84 solutions=0 weighted=0 ms=0
+START 1:5:84
+PART 1:5:84 EXHAUSTED nodes=1
+COUNTS part=1:5:84 solutions=0 weighted=0 ms=0
+START 1:6:84
+PART 1:6:84 EXHAUSTED nodes=239
+COUNTS part=1:6:84 solutions=0 weighted=0 ms=0
+START 1:8:84
+PART 1:8:84 EXHAUSTED nodes=304
+COUNTS part=1:8:84 solutions=0 weighted=0 ms=0
+START 1:11:84
+PART 1:11:84 EXHAUSTED nodes=288
+COUNTS part=1:11:84 solutions=0 weighted=0 ms=0
+START 1:14:84
+PART 1:14:84 EXHAUSTED nodes=243
+COUNTS part=1:14:84 solutions=0 weighted=0 ms=0
+START 0:8:85
+PART 0:8:85 EXHAUSTED nodes=716
+COUNTS part=0:8:85 solutions=0 weighted=0 ms=1
+START 1:7:85
+PART 1:7:85 EXHAUSTED nodes=290
+COUNTS part=1:7:85 solutions=0 weighted=0 ms=0
+START 1:12:85
+PART 1:12:85 EXHAUSTED nodes=243
+COUNTS part=1:12:85 solutions=0 weighted=0 ms=0
+START 0:7:86
+PART 0:7:86 EXHAUSTED nodes=800
+COUNTS part=0:7:86 solutions=0 weighted=0 ms=1
+START 1:13:86
+PART 1:13:86 EXHAUSTED nodes=160
+COUNTS part=1:13:86 solutions=0 weighted=0 ms=0
+START 1:14:86
+PART 1:14:86 EXHAUSTED nodes=116
+COUNTS part=1:14:86 solutions=0 weighted=0 ms=0
+START 0:6:87
+PART 0:6:87 EXHAUSTED nodes=187
+COUNTS part=0:6:87 solutions=0 weighted=0 ms=0
+START 1:5:87
+PART 1:5:87 EXHAUSTED nodes=44
+COUNTS part=1:5:87 solutions=0 weighted=0 ms=0
+START 1:6:87
+PART 1:6:87 EXHAUSTED nodes=265
+COUNTS part=1:6:87 solutions=0 weighted=0 ms=0
+START 1:12:87
+PART 1:12:87 EXHAUSTED nodes=161
+COUNTS part=1:12:87 solutions=0 weighted=0 ms=0
+START 0:6:88
+PART 0:6:88 EXHAUSTED nodes=219
+COUNTS part=0:6:88 solutions=0 weighted=0 ms=0
+START 1:5:88
+PART 1:5:88 EXHAUSTED nodes=31
+COUNTS part=1:5:88 solutions=0 weighted=0 ms=0
+START 1:6:88
+PART 1:6:88 EXHAUSTED nodes=175
+COUNTS part=1:6:88 solutions=0 weighted=0 ms=0
+START 1:10:88
+PART 1:10:88 EXHAUSTED nodes=81
+COUNTS part=1:10:88 solutions=0 weighted=0 ms=0
+START 1:13:88
+PART 1:13:88 EXHAUSTED nodes=50
+COUNTS part=1:13:88 solutions=0 weighted=0 ms=0
+START 1:14:88
+PART 1:14:88 EXHAUSTED nodes=54
+COUNTS part=1:14:88 solutions=0 weighted=0 ms=0
+START 1:17:88
+PART 1:17:88 EXHAUSTED nodes=144
+COUNTS part=1:17:88 solutions=0 weighted=0 ms=0
+START 0:9:89
+PART 0:9:89 EXHAUSTED nodes=194
+COUNTS part=0:9:89 solutions=0 weighted=0 ms=0
+START 1:5:89
+PART 1:5:89 EXHAUSTED nodes=11
+COUNTS part=1:5:89 solutions=0 weighted=0 ms=0
+START 1:7:89
+PART 1:7:89 EXHAUSTED nodes=109
+COUNTS part=1:7:89 solutions=0 weighted=0 ms=0
+START 1:8:89
+PART 1:8:89 EXHAUSTED nodes=70
+COUNTS part=1:8:89 solutions=0 weighted=0 ms=0
+START 1:11:89
+PART 1:11:89 EXHAUSTED nodes=39
+COUNTS part=1:11:89 solutions=0 weighted=0 ms=0
+START 1:14:89
+PART 1:14:89 EXHAUSTED nodes=14
+COUNTS part=1:14:89 solutions=0 weighted=0 ms=0
+START 1:17:89
+PART 1:17:89 EXHAUSTED nodes=62
+COUNTS part=1:17:89 solutions=0 weighted=0 ms=0
+START 0:7:90
+PART 0:7:90 EXHAUSTED nodes=188
+COUNTS part=0:7:90 solutions=0 weighted=0 ms=0
+START 1:6:90
+PART 1:6:90 EXHAUSTED nodes=71
+COUNTS part=1:6:90 solutions=0 weighted=0 ms=0
+START 1:9:90
+PART 1:9:90 EXHAUSTED nodes=57
+COUNTS part=1:9:90 solutions=0 weighted=0 ms=0
+START 1:13:90
+PART 1:13:90 EXHAUSTED nodes=59
+COUNTS part=1:13:90 solutions=0 weighted=0 ms=0
+START 0:1:91
+PART 0:1:91 EXHAUSTED nodes=1
+COUNTS part=0:1:91 solutions=0 weighted=0 ms=0
+START 0:2:91
+PART 0:2:91 EXHAUSTED nodes=6
+COUNTS part=0:2:91 solutions=0 weighted=0 ms=0
+START 0:4:91
+PART 0:4:91 EXHAUSTED nodes=1
+COUNTS part=0:4:91 solutions=0 weighted=0 ms=0
+START 0:8:91
+PART 0:8:91 EXHAUSTED nodes=210
+COUNTS part=0:8:91 solutions=0 weighted=0 ms=0
+START 0:9:91
+PART 0:9:91 EXHAUSTED nodes=99
+COUNTS part=0:9:91 solutions=0 weighted=0 ms=0
+START 1:7:91
+PART 1:7:91 EXHAUSTED nodes=55
+COUNTS part=1:7:91 solutions=0 weighted=0 ms=0
+START 1:9:91
+PART 1:9:91 EXHAUSTED nodes=40
+COUNTS part=1:9:91 solutions=0 weighted=0 ms=0
+START 1:10:91
+PART 1:10:91 EXHAUSTED nodes=29
+COUNTS part=1:10:91 solutions=0 weighted=0 ms=0
+START 1:12:91
+PART 1:12:91 EXHAUSTED nodes=45
+COUNTS part=1:12:91 solutions=0 weighted=0 ms=0
+START 1:14:91
+PART 1:14:91 EXHAUSTED nodes=36
+COUNTS part=1:14:91 solutions=0 weighted=0 ms=0
+START 1:17:91
+PART 1:17:91 EXHAUSTED nodes=28
+COUNTS part=1:17:91 solutions=0 weighted=0 ms=0
+START 0:9:92
+PART 0:9:92 EXHAUSTED nodes=122
+COUNTS part=0:9:92 solutions=0 weighted=0 ms=0
+START 1:3:92
+PART 1:3:92 EXHAUSTED nodes=1
+COUNTS part=1:3:92 solutions=0 weighted=0 ms=0
+START 1:8:92
+PART 1:8:92 EXHAUSTED nodes=82
+COUNTS part=1:8:92 solutions=0 weighted=0 ms=0
+START 1:11:92
+PART 1:11:92 EXHAUSTED nodes=43
+COUNTS part=1:11:92 solutions=0 weighted=0 ms=0
+START 1:14:92
+PART 1:14:92 EXHAUSTED nodes=49
+COUNTS part=1:14:92 solutions=0 weighted=0 ms=0
+START 0:3:93
+PART 0:3:93 EXHAUSTED nodes=1
+COUNTS part=0:3:93 solutions=0 weighted=0 ms=0
+START 0:8:93
+PART 0:8:93 EXHAUSTED nodes=68
+COUNTS part=0:8:93 solutions=0 weighted=0 ms=0
+START 1:9:93
+PART 1:9:93 EXHAUSTED nodes=37
+COUNTS part=1:9:93 solutions=0 weighted=0 ms=0
+START 1:12:93
+PART 1:12:93 EXHAUSTED nodes=39
+COUNTS part=1:12:93 solutions=0 weighted=0 ms=0
+START 1:16:93
+PART 1:16:93 EXHAUSTED nodes=13
+COUNTS part=1:16:93 solutions=0 weighted=0 ms=0
+START 0:3:94
+PART 0:3:94 EXHAUSTED nodes=1
+COUNTS part=0:3:94 solutions=0 weighted=0 ms=0
+START 0:8:94
+PART 0:8:94 EXHAUSTED nodes=79
+COUNTS part=0:8:94 solutions=0 weighted=0 ms=0
+START 1:7:94
+PART 1:7:94 EXHAUSTED nodes=17
+COUNTS part=1:7:94 solutions=0 weighted=0 ms=0
+START 1:10:94
+PART 1:10:94 EXHAUSTED nodes=1
+COUNTS part=1:10:94 solutions=0 weighted=0 ms=0
+START 1:14:94
+PART 1:14:94 EXHAUSTED nodes=1
+COUNTS part=1:14:94 solutions=0 weighted=0 ms=0
+START 1:17:94
+PART 1:17:94 EXHAUSTED nodes=10
+COUNTS part=1:17:94 solutions=0 weighted=0 ms=0
+START 0:7:95
+PART 0:7:95 EXHAUSTED nodes=72
+COUNTS part=0:7:95 solutions=0 weighted=0 ms=0
+START 1:3:95
+PART 1:3:95 EXHAUSTED nodes=1
+COUNTS part=1:3:95 solutions=0 weighted=0 ms=0
+START 1:6:95
+PART 1:6:95 EXHAUSTED nodes=17
+COUNTS part=1:6:95 solutions=0 weighted=0 ms=0
+START 1:8:95
+PART 1:8:95 EXHAUSTED nodes=9
+COUNTS part=1:8:95 solutions=0 weighted=0 ms=0
+START 1:10:95
+PART 1:10:95 EXHAUSTED nodes=5
+COUNTS part=1:10:95 solutions=0 weighted=0 ms=0
+START 1:12:95
+PART 1:12:95 EXHAUSTED nodes=3
+COUNTS part=1:12:95 solutions=0 weighted=0 ms=0
+START 1:14:95
+PART 1:14:95 EXHAUSTED nodes=3
+COUNTS part=1:14:95 solutions=0 weighted=0 ms=0
+START 1:16:95
+PART 1:16:95 EXHAUSTED nodes=1
+COUNTS part=1:16:95 solutions=0 weighted=0 ms=0
+START 1:17:95
+PART 1:17:95 EXHAUSTED nodes=1
+COUNTS part=1:17:95 solutions=0 weighted=0 ms=0
+START 0:3:96
+PART 0:3:96 EXHAUSTED nodes=1
+COUNTS part=0:3:96 solutions=0 weighted=0 ms=0
+START 0:4:96
+PART 0:4:96 EXHAUSTED nodes=1
+COUNTS part=0:4:96 solutions=0 weighted=0 ms=0
+START 1:3:96
+PART 1:3:96 EXHAUSTED nodes=1
+COUNTS part=1:3:96 solutions=0 weighted=0 ms=0
+START 1:7:96
+PART 1:7:96 EXHAUSTED nodes=10
+COUNTS part=1:7:96 solutions=0 weighted=0 ms=0
+START 1:11:96
+PART 1:11:96 EXHAUSTED nodes=9
+COUNTS part=1:11:96 solutions=0 weighted=0 ms=0
+START 1:17:96
+PART 1:17:96 EXHAUSTED nodes=7
+COUNTS part=1:17:96 solutions=0 weighted=0 ms=0
+START 0:2:97
+PART 0:2:97 EXHAUSTED nodes=1
+COUNTS part=0:2:97 solutions=0 weighted=0 ms=0
+START 1:3:97
+PART 1:3:97 EXHAUSTED nodes=1
+COUNTS part=1:3:97 solutions=0 weighted=0 ms=0
+START 1:8:97
+PART 1:8:97 EXHAUSTED nodes=13
+COUNTS part=1:8:97 solutions=0 weighted=0 ms=0
+START 1:11:97
+PART 1:11:97 EXHAUSTED nodes=7
+COUNTS part=1:11:97 solutions=0 weighted=0 ms=0
+START 1:13:97
+PART 1:13:97 EXHAUSTED nodes=6
+COUNTS part=1:13:97 solutions=0 weighted=0 ms=0
+START 0:3:98
+PART 0:3:98 EXHAUSTED nodes=1
+COUNTS part=0:3:98 solutions=0 weighted=0 ms=0
+START 0:9:98
+PART 0:9:98 EXHAUSTED nodes=21
+COUNTS part=0:9:98 solutions=0 weighted=0 ms=0
+START 1:7:98
+PART 1:7:98 EXHAUSTED nodes=7
+COUNTS part=1:7:98 solutions=0 weighted=0 ms=0
+START 1:10:98
+PART 1:10:98 EXHAUSTED nodes=6
+COUNTS part=1:10:98 solutions=0 weighted=0 ms=0
+START 1:12:98
+PART 1:12:98 EXHAUSTED nodes=6
+COUNTS part=1:12:98 solutions=0 weighted=0 ms=0
+START 1:14:98
+PART 1:14:98 EXHAUSTED nodes=6
+COUNTS part=1:14:98 solutions=0 weighted=0 ms=0
+START 0:2:99
+PART 0:2:99 EXHAUSTED nodes=1
+COUNTS part=0:2:99 solutions=0 weighted=0 ms=0
+START 0:9:99
+PART 0:9:99 EXHAUSTED nodes=9
+COUNTS part=0:9:99 solutions=0 weighted=0 ms=0
+START 1:2:99
+PART 1:2:99 EXHAUSTED nodes=1
+COUNTS part=1:2:99 solutions=0 weighted=0 ms=0
+START 1:6:99
+PART 1:6:99 EXHAUSTED nodes=6
+COUNTS part=1:6:99 solutions=0 weighted=0 ms=0
+START 1:8:99
+PART 1:8:99 EXHAUSTED nodes=6
+COUNTS part=1:8:99 solutions=0 weighted=0 ms=0
+START 1:11:99
+PART 1:11:99 EXHAUSTED nodes=1
+COUNTS part=1:11:99 solutions=0 weighted=0 ms=0
+START 1:13:99
+PART 1:13:99 EXHAUSTED nodes=1
+COUNTS part=1:13:99 solutions=0 weighted=0 ms=0
+START 1:16:99
+PART 1:16:99 EXHAUSTED nodes=1
+COUNTS part=1:16:99 solutions=0 weighted=0 ms=0
+START 0:6:101
+PART 0:6:101 EXHAUSTED nodes=9
+COUNTS part=0:6:101 solutions=0 weighted=0 ms=0
+START 1:5:101
+PART 1:5:101 EXHAUSTED nodes=1
+COUNTS part=1:5:101 solutions=0 weighted=0 ms=0
+START 1:7:101
+PART 1:7:101 EXHAUSTED nodes=1
+COUNTS part=1:7:101 solutions=0 weighted=0 ms=0
+START 1:9:101
+PART 1:9:101 EXHAUSTED nodes=1
+COUNTS part=1:9:101 solutions=0 weighted=0 ms=0
+START 1:11:101
+PART 1:11:101 EXHAUSTED nodes=1
+COUNTS part=1:11:101 solutions=0 weighted=0 ms=0
+START 1:13:101
+PART 1:13:101 EXHAUSTED nodes=1
+COUNTS part=1:13:101 solutions=0 weighted=0 ms=0
+START 1:16:101
+PART 1:16:101 EXHAUSTED nodes=1
+COUNTS part=1:16:101 solutions=0 weighted=0 ms=0
+START 0:6:102
+PART 0:6:102 EXHAUSTED nodes=6
+COUNTS part=0:6:102 solutions=0 weighted=0 ms=0
+START 1:5:102
+PART 1:5:102 EXHAUSTED nodes=1
+COUNTS part=1:5:102 solutions=0 weighted=0 ms=0
+START 1:8:102
+PART 1:8:102 EXHAUSTED nodes=1
+COUNTS part=1:8:102 solutions=0 weighted=0 ms=0
+START 1:7:103
+PART 1:7:103 EXHAUSTED nodes=1
+COUNTS part=1:7:103 solutions=0 weighted=0 ms=0
+START 1:9:103
+PART 1:9:103 EXHAUSTED nodes=1
+COUNTS part=1:9:103 solutions=0 weighted=0 ms=0
+START 1:11:103
+PART 1:11:103 EXHAUSTED nodes=1
+COUNTS part=1:11:103 solutions=0 weighted=0 ms=0
+START 1:14:103
+PART 1:14:103 EXHAUSTED nodes=1
+COUNTS part=1:14:103 solutions=0 weighted=0 ms=0
+START 1:16:103
+PART 1:16:103 EXHAUSTED nodes=1
+COUNTS part=1:16:103 solutions=0 weighted=0 ms=0
+START 0:8:104
+PART 0:8:104 EXHAUSTED nodes=1
+COUNTS part=0:8:104 solutions=0 weighted=0 ms=0
+START 0:7:105
+PART 0:7:105 EXHAUSTED nodes=1
+COUNTS part=0:7:105 solutions=0 weighted=0 ms=0
+START 1:7:105
+PART 1:7:105 EXHAUSTED nodes=1
+COUNTS part=1:7:105 solutions=0 weighted=0 ms=0
+START 1:8:105
+PART 1:8:105 EXHAUSTED nodes=1
+COUNTS part=1:8:105 solutions=0 weighted=0 ms=0
+START 1:10:105
+PART 1:10:105 EXHAUSTED nodes=1
+COUNTS part=1:10:105 solutions=0 weighted=0 ms=0
+START 1:12:105
+PART 1:12:105 EXHAUSTED nodes=1
+COUNTS part=1:12:105 solutions=0 weighted=0 ms=0
+START 1:16:105
+PART 1:16:105 EXHAUSTED nodes=1
+COUNTS part=1:16:105 solutions=0 weighted=0 ms=0
+START 0:6:106
+PART 0:6:106 EXHAUSTED nodes=2
+COUNTS part=0:6:106 solutions=0 weighted=0 ms=0
+START 0:7:106
+PART 0:7:106 EXHAUSTED nodes=4
+COUNTS part=0:7:106 solutions=0 weighted=0 ms=0
+START 0:9:106
+PART 0:9:106 EXHAUSTED nodes=1
+COUNTS part=0:9:106 solutions=0 weighted=0 ms=0
+START 1:6:106
+PART 1:6:106 EXHAUSTED nodes=1
+COUNTS part=1:6:106 solutions=0 weighted=0 ms=0
+START 1:7:106
+PART 1:7:106 EXHAUSTED nodes=1
+COUNTS part=1:7:106 solutions=0 weighted=0 ms=0
+START 1:9:106
+PART 1:9:106 EXHAUSTED nodes=1
+COUNTS part=1:9:106 solutions=0 weighted=0 ms=0
+START 1:10:106
+PART 1:10:106 EXHAUSTED nodes=1
+COUNTS part=1:10:106 solutions=0 weighted=0 ms=0
+START 1:13:106
+PART 1:13:106 EXHAUSTED nodes=1
+COUNTS part=1:13:106 solutions=0 weighted=0 ms=0
+START 1:14:106
+PART 1:14:106 EXHAUSTED nodes=1
+COUNTS part=1:14:106 solutions=0 weighted=0 ms=0
+START 0:6:107
+PART 0:6:107 EXHAUSTED nodes=1
+COUNTS part=0:6:107 solutions=0 weighted=0 ms=0
+START 0:8:107
+PART 0:8:107 EXHAUSTED nodes=4
+COUNTS part=0:8:107 solutions=0 weighted=0 ms=0
+START 1:5:107
+PART 1:5:107 EXHAUSTED nodes=1
+COUNTS part=1:5:107 solutions=0 weighted=0 ms=0
+START 1:8:107
+PART 1:8:107 EXHAUSTED nodes=1
+COUNTS part=1:8:107 solutions=0 weighted=0 ms=0
+START 1:10:107
+PART 1:10:107 EXHAUSTED nodes=1
+COUNTS part=1:10:107 solutions=0 weighted=0 ms=0
+START 1:11:107
+PART 1:11:107 EXHAUSTED nodes=1
+COUNTS part=1:11:107 solutions=0 weighted=0 ms=0
+START 1:13:107
+PART 1:13:107 EXHAUSTED nodes=1
+COUNTS part=1:13:107 solutions=0 weighted=0 ms=0
+START 1:16:107
+PART 1:16:107 EXHAUSTED nodes=1
+COUNTS part=1:16:107 solutions=0 weighted=0 ms=0
+START 1:17:107
+PART 1:17:107 EXHAUSTED nodes=1
+COUNTS part=1:17:107 solutions=0 weighted=0 ms=0
+START 1:7:108
+PART 1:7:108 EXHAUSTED nodes=1
+COUNTS part=1:7:108 solutions=0 weighted=0 ms=0
+START 1:11:108
+PART 1:11:108 EXHAUSTED nodes=1
+COUNTS part=1:11:108 solutions=0 weighted=0 ms=0
+START 1:14:108
+PART 1:14:108 EXHAUSTED nodes=1
+COUNTS part=1:14:108 solutions=0 weighted=0 ms=0
+START 1:17:108
+PART 1:17:108 EXHAUSTED nodes=1
+COUNTS part=1:17:108 solutions=0 weighted=0 ms=0
+START 0:7:109
+PART 0:7:109 EXHAUSTED nodes=1
+COUNTS part=0:7:109 solutions=0 weighted=0 ms=0
+START 0:9:109
+PART 0:9:109 EXHAUSTED nodes=1
+COUNTS part=0:9:109 solutions=0 weighted=0 ms=0
+START 1:6:109
+PART 1:6:109 EXHAUSTED nodes=1
+COUNTS part=1:6:109 solutions=0 weighted=0 ms=0
+START 1:8:109
+PART 1:8:109 EXHAUSTED nodes=1
+COUNTS part=1:8:109 solutions=0 weighted=0 ms=0
+START 1:11:109
+PART 1:11:109 EXHAUSTED nodes=1
+COUNTS part=1:11:109 solutions=0 weighted=0 ms=0
+START 1:16:109
+PART 1:16:109 EXHAUSTED nodes=1
+COUNTS part=1:16:109 solutions=0 weighted=0 ms=0
+START 0:7:110
+PART 0:7:110 EXHAUSTED nodes=1
+COUNTS part=0:7:110 solutions=0 weighted=0 ms=0
+START 0:9:110
+PART 0:9:110 EXHAUSTED nodes=1
+COUNTS part=0:9:110 solutions=0 weighted=0 ms=0
+START 1:6:110
+PART 1:6:110 EXHAUSTED nodes=1
+COUNTS part=1:6:110 solutions=0 weighted=0 ms=0
+START 1:9:110
+PART 1:9:110 EXHAUSTED nodes=1
+COUNTS part=1:9:110 solutions=0 weighted=0 ms=0
+START 1:12:110
+PART 1:12:110 EXHAUSTED nodes=1
+COUNTS part=1:12:110 solutions=0 weighted=0 ms=0
+START 1:16:110
+PART 1:16:110 EXHAUSTED nodes=1
+COUNTS part=1:16:110 solutions=0 weighted=0 ms=0
+START 1:7:111
+PART 1:7:111 EXHAUSTED nodes=1
+COUNTS part=1:7:111 solutions=0 weighted=0 ms=0
+START 1:10:111
+PART 1:10:111 EXHAUSTED nodes=1
+COUNTS part=1:10:111 solutions=0 weighted=0 ms=0
+START 1:13:111
+PART 1:13:111 EXHAUSTED nodes=1
+COUNTS part=1:13:111 solutions=0 weighted=0 ms=0
+START 0:8:112
+PART 0:8:112 EXHAUSTED nodes=1
+COUNTS part=0:8:112 solutions=0 weighted=0 ms=0
+START 1:5:112
+PART 1:5:112 EXHAUSTED nodes=1
+COUNTS part=1:5:112 solutions=0 weighted=0 ms=0
+START 1:9:112
+PART 1:9:112 EXHAUSTED nodes=1
+COUNTS part=1:9:112 solutions=0 weighted=0 ms=0
+START 1:13:112
+PART 1:13:112 EXHAUSTED nodes=1
+COUNTS part=1:13:112 solutions=0 weighted=0 ms=0
+START 0:6:113
+PART 0:6:113 EXHAUSTED nodes=1
+COUNTS part=0:6:113 solutions=0 weighted=0 ms=0
+START 0:9:113
+PART 0:9:113 EXHAUSTED nodes=1
+COUNTS part=0:9:113 solutions=0 weighted=0 ms=0
+START 1:7:113
+PART 1:7:113 EXHAUSTED nodes=1
+COUNTS part=1:7:113 solutions=0 weighted=0 ms=0
+START 1:10:113
+PART 1:10:113 EXHAUSTED nodes=1
+COUNTS part=1:10:113 solutions=0 weighted=0 ms=0
+START 1:14:113
+PART 1:14:113 EXHAUSTED nodes=1
+COUNTS part=1:14:113 solutions=0 weighted=0 ms=0
+START 0:7:114
+PART 0:7:114 EXHAUSTED nodes=1
+COUNTS part=0:7:114 solutions=0 weighted=0 ms=0
+START 0:9:114
+PART 0:9:114 EXHAUSTED nodes=1
+COUNTS part=0:9:114 solutions=0 weighted=0 ms=0
+START 1:6:114
+PART 1:6:114 EXHAUSTED nodes=1
+COUNTS part=1:6:114 solutions=0 weighted=0 ms=0
+START 1:8:114
+PART 1:8:114 EXHAUSTED nodes=1
+COUNTS part=1:8:114 solutions=0 weighted=0 ms=0
+START 1:9:114
+PART 1:9:114 EXHAUSTED nodes=1
+COUNTS part=1:9:114 solutions=0 weighted=0 ms=0
+START 1:10:114
+PART 1:10:114 EXHAUSTED nodes=1
+COUNTS part=1:10:114 solutions=0 weighted=0 ms=0
+START 1:12:114
+PART 1:12:114 EXHAUSTED nodes=1
+COUNTS part=1:12:114 solutions=0 weighted=0 ms=0
+START 1:13:114
+PART 1:13:114 EXHAUSTED nodes=1
+COUNTS part=1:13:114 solutions=0 weighted=0 ms=0
+START 1:16:114
+PART 1:16:114 EXHAUSTED nodes=1
+COUNTS part=1:16:114 solutions=0 weighted=0 ms=0
+START 1:17:114
+PART 1:17:114 EXHAUSTED nodes=1
+COUNTS part=1:17:114 solutions=0 weighted=0 ms=0
+START 0:8:115
+PART 0:8:115 EXHAUSTED nodes=1
+COUNTS part=0:8:115 solutions=0 weighted=0 ms=0
+START 1:7:115
+PART 1:7:115 EXHAUSTED nodes=1
+COUNTS part=1:7:115 solutions=0 weighted=0 ms=0
+START 1:9:115
+PART 1:9:115 EXHAUSTED nodes=1
+COUNTS part=1:9:115 solutions=0 weighted=0 ms=0
+START 1:11:115
+PART 1:11:115 EXHAUSTED nodes=1
+COUNTS part=1:11:115 solutions=0 weighted=0 ms=0
+START 1:12:115
+PART 1:12:115 EXHAUSTED nodes=1
+COUNTS part=1:12:115 solutions=0 weighted=0 ms=0
+START 1:14:115
+PART 1:14:115 EXHAUSTED nodes=1
+COUNTS part=1:14:115 solutions=0 weighted=0 ms=0
+START 1:17:115
+PART 1:17:115 EXHAUSTED nodes=1
+COUNTS part=1:17:115 solutions=0 weighted=0 ms=0
+START 0:7:116
+PART 0:7:116 EXHAUSTED nodes=1
+COUNTS part=0:7:116 solutions=0 weighted=0 ms=0
+START 0:9:116
+PART 0:9:116 EXHAUSTED nodes=1
+COUNTS part=0:9:116 solutions=0 weighted=0 ms=0
+START 1:8:116
+PART 1:8:116 EXHAUSTED nodes=1
+COUNTS part=1:8:116 solutions=0 weighted=0 ms=0
+START 1:12:116
+PART 1:12:116 EXHAUSTED nodes=1
+COUNTS part=1:12:116 solutions=0 weighted=0 ms=0
+START 1:14:116
+PART 1:14:116 EXHAUSTED nodes=1
+COUNTS part=1:14:116 solutions=0 weighted=0 ms=0
+START 0:8:117
+PART 0:8:117 EXHAUSTED nodes=1
+COUNTS part=0:8:117 solutions=0 weighted=0 ms=0
+START 1:6:117
+PART 1:6:117 EXHAUSTED nodes=1
+COUNTS part=1:6:117 solutions=0 weighted=0 ms=0
+START 1:9:117
+PART 1:9:117 EXHAUSTED nodes=1
+COUNTS part=1:9:117 solutions=0 weighted=0 ms=0
+START 1:12:117
+PART 1:12:117 EXHAUSTED nodes=1
+COUNTS part=1:12:117 solutions=0 weighted=0 ms=0
+START 1:14:117
+PART 1:14:117 EXHAUSTED nodes=1
+COUNTS part=1:14:117 solutions=0 weighted=0 ms=0
+START 1:16:117
+PART 1:16:117 EXHAUSTED nodes=1
+COUNTS part=1:16:117 solutions=0 weighted=0 ms=0
+START 0:6:118
+PART 0:6:118 EXHAUSTED nodes=1
+COUNTS part=0:6:118 solutions=0 weighted=0 ms=0
+START 1:5:118
+PART 1:5:118 EXHAUSTED nodes=1
+COUNTS part=1:5:118 solutions=0 weighted=0 ms=0
+START 1:7:118
+PART 1:7:118 EXHAUSTED nodes=1
+COUNTS part=1:7:118 solutions=0 weighted=0 ms=0
+START 1:13:119
+PART 1:13:119 EXHAUSTED nodes=1
+COUNTS part=1:13:119 solutions=0 weighted=0 ms=0
+START 1:14:119
+PART 1:14:119 EXHAUSTED nodes=1
+COUNTS part=1:14:119 solutions=0 weighted=0 ms=0
+START 0:1:120
+PART 0:1:120 EXHAUSTED nodes=1
+COUNTS part=0:1:120 solutions=0 weighted=0 ms=0
+START 0:3:120
+PART 0:3:120 EXHAUSTED nodes=1
+COUNTS part=0:3:120 solutions=0 weighted=0 ms=0
+START 0:9:120
+PART 0:9:120 EXHAUSTED nodes=1
+COUNTS part=0:9:120 solutions=0 weighted=0 ms=0
+START 0:2:121
+PART 0:2:121 EXHAUSTED nodes=1
+COUNTS part=0:2:121 solutions=0 weighted=0 ms=0
+START 0:3:121
+PART 0:3:121 EXHAUSTED nodes=1
+COUNTS part=0:3:121 solutions=0 weighted=0 ms=0
+START 0:7:121
+PART 0:7:121 EXHAUSTED nodes=1
+COUNTS part=0:7:121 solutions=0 weighted=0 ms=0
+START 1:2:121
+PART 1:2:121 EXHAUSTED nodes=1
+COUNTS part=1:2:121 solutions=0 weighted=0 ms=0
+START 1:6:121
+PART 1:6:121 EXHAUSTED nodes=1
+COUNTS part=1:6:121 solutions=0 weighted=0 ms=0
+START 1:9:121
+PART 1:9:121 EXHAUSTED nodes=1
+COUNTS part=1:9:121 solutions=0 weighted=0 ms=0
+START 1:12:121
+PART 1:12:121 EXHAUSTED nodes=1
+COUNTS part=1:12:121 solutions=0 weighted=0 ms=0
+START 1:14:121
+PART 1:14:121 EXHAUSTED nodes=1
+COUNTS part=1:14:121 solutions=0 weighted=0 ms=0
+START 0:1:122
+PART 0:1:122 EXHAUSTED nodes=1
+COUNTS part=0:1:122 solutions=0 weighted=0 ms=0
+START 0:8:122
+PART 0:8:122 EXHAUSTED nodes=1
+COUNTS part=0:8:122 solutions=0 weighted=0 ms=0
+START 1:9:122
+PART 1:9:122 EXHAUSTED nodes=1
+COUNTS part=1:9:122 solutions=0 weighted=0 ms=0
+START 1:11:122
+PART 1:11:122 EXHAUSTED nodes=1
+COUNTS part=1:11:122 solutions=0 weighted=0 ms=0
+START 1:14:122
+PART 1:14:122 EXHAUSTED nodes=1
+COUNTS part=1:14:122 solutions=0 weighted=0 ms=0
+START 1:17:122
+PART 1:17:122 EXHAUSTED nodes=1
+COUNTS part=1:17:122 solutions=0 weighted=0 ms=0
+START 1:6:123
+PART 1:6:123 EXHAUSTED nodes=1
+COUNTS part=1:6:123 solutions=0 weighted=0 ms=0
+START 1:11:123
+PART 1:11:123 EXHAUSTED nodes=1
+COUNTS part=1:11:123 solutions=0 weighted=0 ms=0
+START 1:13:123
+PART 1:13:123 EXHAUSTED nodes=1
+COUNTS part=1:13:123 solutions=0 weighted=0 ms=0
+START 1:16:123
+PART 1:16:123 EXHAUSTED nodes=1
+COUNTS part=1:16:123 solutions=0 weighted=0 ms=0
+START 0:2:124
+PART 0:2:124 EXHAUSTED nodes=1
+COUNTS part=0:2:124 solutions=0 weighted=0 ms=0
+START 0:6:124
+PART 0:6:124 EXHAUSTED nodes=1
+COUNTS part=0:6:124 solutions=0 weighted=0 ms=0
+START 0:8:124
+PART 0:8:124 EXHAUSTED nodes=1
+COUNTS part=0:8:124 solutions=0 weighted=0 ms=0
+TOTAL solutions=0 weighted=0
+EXIT 0 wall_s=374.743

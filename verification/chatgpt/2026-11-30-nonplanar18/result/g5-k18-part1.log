@@ -1,0 +1,4 @@
+SETUP n=5 triples=317750 bytes=635500000
+real 752.99
+user 745.03
+sys 1.56

@@ -1,0 +1,14 @@
+SETUP n=4 triples=41664 bytes=42663936
+WITNESS (0,0,0) (0,0,1) (0,0,2) (0,0,3) (0,1,1) (0,3,1) (1,1,1) (2,2,0) (2,3,0) (3,1,2) (3,3,3)
+PART 0 EXHAUSTED nodes=911769
+COUNTS part=0 solutions=506 weighted=24288 ms=2222
+PART 1 EXHAUSTED nodes=355905
+COUNTS part=1 solutions=0 weighted=0 ms=572
+PART 5 EXHAUSTED nodes=5669
+COUNTS part=5 solutions=0 weighted=0 ms=9
+PART 21 EXHAUSTED nodes=8
+COUNTS part=21 solutions=0 weighted=0 ms=0
+TOTAL solutions=506 weighted=24288
+real 3.36
+user 3.22
+sys 0.12

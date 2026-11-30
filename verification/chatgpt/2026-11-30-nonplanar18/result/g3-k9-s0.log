@@ -1,0 +1,59 @@
+SETUP n=3 triples=2925 bytes=1263600
+PART 0 EXHAUSTED nodes=2998
+COUNTS part=0 solutions=0 weighted=0 ms=3
+PART 1 EXHAUSTED nodes=1998
+COUNTS part=1 solutions=0 weighted=0 ms=0
+PART 2 EXHAUSTED nodes=1889
+COUNTS part=2 solutions=0 weighted=0 ms=0
+PART 3 EXHAUSTED nodes=1100
+COUNTS part=3 solutions=0 weighted=0 ms=0
+PART 4 EXHAUSTED nodes=750
+COUNTS part=4 solutions=0 weighted=0 ms=1
+PART 5 EXHAUSTED nodes=647
+COUNTS part=5 solutions=0 weighted=0 ms=0
+PART 6 EXHAUSTED nodes=735
+COUNTS part=6 solutions=0 weighted=0 ms=0
+PART 7 EXHAUSTED nodes=362
+COUNTS part=7 solutions=0 weighted=0 ms=0
+PART 8 EXHAUSTED nodes=381
+COUNTS part=8 solutions=0 weighted=0 ms=0
+PART 9 EXHAUSTED nodes=141
+COUNTS part=9 solutions=0 weighted=0 ms=0
+PART 10 EXHAUSTED nodes=75
+COUNTS part=10 solutions=0 weighted=0 ms=0
+PART 11 EXHAUSTED nodes=60
+COUNTS part=11 solutions=0 weighted=0 ms=0
+PART 12 EXHAUSTED nodes=38
+COUNTS part=12 solutions=0 weighted=0 ms=0
+PART 13 EXHAUSTED nodes=37
+COUNTS part=13 solutions=0 weighted=0 ms=0
+PART 14 EXHAUSTED nodes=17
+COUNTS part=14 solutions=0 weighted=0 ms=0
+PART 15 EXHAUSTED nodes=12
+COUNTS part=15 solutions=0 weighted=0 ms=0
+PART 16 EXHAUSTED nodes=7
+COUNTS part=16 solutions=0 weighted=0 ms=0
+PART 17 EXHAUSTED nodes=6
+COUNTS part=17 solutions=0 weighted=0 ms=0
+PART 18 EXHAUSTED nodes=2
+COUNTS part=18 solutions=0 weighted=0 ms=0
+PART 19 EXHAUSTED nodes=1
+COUNTS part=19 solutions=0 weighted=0 ms=0
+PART 20 EXHAUSTED nodes=1
+COUNTS part=20 solutions=0 weighted=0 ms=0
+PART 21 EXHAUSTED nodes=1
+COUNTS part=21 solutions=0 weighted=0 ms=0
+PART 22 EXHAUSTED nodes=1
+COUNTS part=22 solutions=0 weighted=0 ms=0
+PART 23 EXHAUSTED nodes=1
+COUNTS part=23 solutions=0 weighted=0 ms=0
+PART 24 EXHAUSTED nodes=1
+COUNTS part=24 solutions=0 weighted=0 ms=0
+PART 25 EXHAUSTED nodes=1
+COUNTS part=25 solutions=0 weighted=0 ms=0
+PART 26 EXHAUSTED nodes=1
+COUNTS part=26 solutions=0 weighted=0 ms=0
+TOTAL solutions=0 weighted=0
+real 0.03
+user 0.02
+sys 0.00

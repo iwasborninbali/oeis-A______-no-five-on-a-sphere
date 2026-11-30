@@ -1,0 +1,2 @@
+g3-k8-clique-control.log:2 n=3 size=8 five_subsets=56 PASS
+g4-k11-clique-control.log:2 n=4 size=11 five_subsets=462 PASS
