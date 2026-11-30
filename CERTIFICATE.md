@@ -9,11 +9,11 @@ finite radius; a plane is not a sphere).
 
 1. a(1) = 1, a(2) = 4, a(3) = 9, a(4) = 12.
 2. a(5) = 17.
-3. 20 ≤ a(6) ≤ 29.
 
-Stated beside the claim, not part of the candidate sequence: the largest admissible set not contained in a plane
-has 8 points for n = 3 and 11 for n = 4, and between 15 and 17 for n = 5; C(3) = 8, C(4) = 11, 14 ≤ C(5) ≤ 16,
-17 ≤ C(6) ≤ 24, where C(n) forbids five points on a sphere or on a plane.
+Stated beside the claim and not part of it (each with its own standing under "Not covered"): 20 ≤ a(6) ≤ 29; the
+largest admissible set not contained in a plane has 8 points for n = 3 and 11 for n = 4, and between 15 and 17 for
+n = 5; C(3) = 8, C(4) = 11, 14 ≤ C(5) ≤ 16, 17 ≤ C(6) ≤ 24, where C(n) forbids five points on a sphere or on a
+plane.
 
 ## The written argument
 
@@ -76,6 +76,18 @@ is satisfiable, and its model is a non-planar admissible set of 11 points; for n
 are satisfiable; the number of five-point clauses for n = 3 (13,788) equals the number of forbidden five-sets
 counted by the agent's separate brute-force program.
 
+Three more programs of the guide's stand between the agents' searches and the claim, none sharing code with them:
+
+- `check_ledger.py` reads the second agent's table of parts and checks that every part is a prefix least under the
+  48 symmetries, that no part is a prefix of another, and that every least one-point prefix is a part or is
+  covered by all its least extensions: 1,953 parts, complete.
+- `count_nonplanar.py` counts the non-planar admissible sets for n = 3 by plain enumeration with rank tests: 984 of
+  eight points, none of nine, the second agent's numbers.
+- `geometry_sums.cpp` counts, from the linear equations of a centre, the grid points on the circle of every
+  triple and on the sphere of every quadruple: the two sums equal the ones the first agent's program prints for
+  n = 3, 4, 5 (155,640 and 38,157,644 for n = 5), and for n = 4 the first is four times the 6,360 four-point
+  clauses of the guide's formula. So the forbidden structure the first search runs on is the right one at n = 5.
+
 ### Producer 2: a ChatGPT agent's exhaustive searches (`verification/chatgpt/2026-11-30-no5sphere/`)
 
 Thread `compute-no5sphere` through the lab's bridge, 30 Nov 2026 (WITA), two rounds; the task is `TASK.md`, the
@@ -93,6 +105,25 @@ agent's.
 | a(5) ≤ 23, a(6) ≤ 29 | `orbit_integer.py` | every shell and every dilated copy of the grids of side 2, 3, 4 gives, summed over the 48 symmetries, a linear inequality on the numbers of points per orbit; all orbit-count vectors are enumerated |
 
 Together: a(5) ≤ 17 from "planar maximum 17" and "no non-planar set of 18"; a(5) = 17 with the witness.
+
+### Producer 3: a second ChatGPT agent's separate search (`verification/chatgpt/2026-11-30-nonplanar18/`)
+
+Thread `verify-nonplanar18`, 30 Nov 2026 (WITA), two replies; the task is `TASK.md` (sent as text alone: an archive
+of this repository would have carried the first agent's programs); the delivery is `result/` (branch
+`chatgpt/2026-11-30-nonplanar18`, commit 2b2a04e; `MANIFEST.sha256` verified by the guide, 49 files). The agent was
+told to read nothing but its task; it reports having read the lab's `RULES.md` besides and no other file. The
+first agent's programs were public at that time, so its blindness rests on that instruction.
+
+| Statement | Program | Method |
+|---|---|---|
+| non-planar maximum 8 for n = 3 and 11 for n = 4; 984 sets of eight points (22 up to symmetry) and 24,288 sets of eleven (506 up to symmetry), each total obtained with and without the symmetry reduction; none of nine, none of twelve | `search.cpp` | points taken in increasing number; a compatibility graph on the candidates; a greedy colouring bound; with symmetry, every sorted prefix must be least under the 48 symmetries |
+| a non-planar admissible set of 15 points for n = 5 | `search.cpp` | first set found; tested by its separate `checker.py` and by the guide's function |
+| **no non-planar admissible set of 18 points for n = 5** | `search.cpp` (8 parts fixing the first point), `search_parts.cpp` (78 parts fixing two points), `search_prefix.cpp` (1,867 parts fixing three points) | 1,953 parts, 464,020,460 nodes, no solution. `search_prefix.cpp` adds two prunings: candidates that cannot occur in a least set given the current prefix, and candidates with too few neighbours |
+
+Compared with the first agent's search: another order of the points (plain coordinates instead of orbits), the
+symmetry test at every depth instead of the first three points, tables per triple instead of per quadruple, no
+shell bounds, increasing order throughout. Common to both: the reduction to "no four on a circle, no five on a
+sphere" and a greedy colouring bound on a compatibility graph.
 
 ## Replay
 
@@ -122,21 +153,27 @@ Everything below was run on the lab's server (6 cores, 12 GB, Ubuntu 24.04), 29 
   - the planar controls `circle2 2 n 0 s` for n = 1..7, circles only and circles or lines: 1, 3, 5, 7, 9, 11, 14
     in both readings, the seven terms of A395821 quoted in the task.
   Not replayed: the strict searches for n = 5 (C(5) ≤ 16) and `greedy6`.
+- The second agent's programs: compiled with g++ 13.3.0 and run from scratch by the guide with his own script
+  (`verification/chatgpt/2026-11-30-nonplanar18/replay-guide/`: `replay.sh`, three logs, `replay-controls.log`).
+  The controls gave 984 and 22, 24,288 and 506, none of nine and none of twelve, and a set of 15 points for n = 5.
+  All 1,953 parts for n = 5, 18 points were replayed; `compare_replay.py` finds every part of the ledger in the
+  logs, no other part, every node count equal (464,020,460 in all) and no solution
+  (`replay-guide/ledger-and-comparison.txt`).
 
 ## Not covered
 
-- **a(5) ≤ 17, the non-planar half.** "No non-planar admissible set of 18 points for n = 5" rests on one program
-  family by one author (`cubic2.cpp` and its variants). The guide read it and replayed it; no separately written
-  program has searched this case, and there is no machine-checked proof of it. A second, blind
-  search is ordered: `verification/chatgpt/2026-11-30-nonplanar18/TASK.md`. The first program is public, so the
-  second agent's blindness rests on its instruction to read only the task file.
-- The same holds for "largest non-planar set" at n = 4 (11) and for C(4) ≤ 11 (the agent's program only, replayed)
-  and for C(5) ≤ 16 (the agent's program only, read and not replayed). (C(3) = 8 and the non-planar 8 at n = 3 are also covered by the guide's proofs: C(3) ≤ 8 directly, and no
+- **a(5) ≤ 17, the non-planar half, has no machine-checked proof.** It rests on two exhaustive searches written
+  separately by two ChatGPT agents, both read and replayed whole by the guide. Both use the same reduction and the
+  same kind of bound (a greedy colouring), and the second agent's blindness to the first program rests on its
+  instruction. The guide's SAT method does not reach this case.
+- "Largest non-planar set" at n = 4 (11): the two agents' searches, no proof of the guide's. At n = 5 it is known
+  only to lie between 15 and 17. C(4) ≤ 11 is the first agent's program only (replayed), C(5) ≤ 16 the first
+  agent's program only (read, not replayed). (C(3) = 8 and the non-planar 8 at n = 3 are also covered by the guide's proofs: C(3) ≤ 8 directly, and no
   non-planar set of 9 points for n = 3 by question A with K = 9.)
 - a(6): only bounds. In a plane 20 is the most (the guide's proofs and the agent's search agree). The upper bound
   29 is the agent's orbit argument, read and replayed by the guide, not re-derived by a second program.
-- The numbers of maximum sets (70, 9, 618 and their classes) are the agent's; the guide replayed the program and
-  did not count them independently.
+- The numbers of maximum sets (70, 9, 618 and their classes) are the first agent's, and 24,288 (506 classes) the
+  second agent's; the guide replayed the programs and counted independently only the 984 sets for n = 3.
 - The DRAT proofs were checked by drat-trim, not by a formally verified checker.
 - The plain question A for n = 4 without the symmetry step was not solved (stopped after about 47 minutes), nor
   was the whole question for n = 4, K = 13 (stopped after four hours); the two-case proof replaces both.
@@ -153,10 +190,19 @@ Everything below was run on the lab's server (6 cores, 12 GB, Ubuntu 24.04), 29 
   prefix argument, the peeling steps and the splitting of root 0 into ranges of the second point. Found no error.
   Not read: `nonplanar5.cpp` and `greedy6.cpp` (the first is superseded by round 2, the second only finds sets,
   which are checked separately).
-- Replayed the agent's programs from scratch (see Replay).
+- Replayed the first agent's programs from scratch (see Replay).
+- Read the second agent's `search.cpp`, `search_parts.cpp` and `search_prefix.cpp` line by line, and went through
+  the proof of its candidate filter step by step (a candidate whose image under a symmetry falls before the first
+  difference between the prefix and its image, or exactly on it when the next difference lies in the image,
+  cannot belong to a least set). Found no error. Its driver scripts were not relied on: the guide's replay uses
+  his own script, his own check of the ledger and his own comparison of the logs.
+- Replayed the second agent's search whole: 1,953 parts, node counts equal, no solution.
+- Counted the forbidden circles and spheres for n = 3, 4, 5 with his own program: equal to the first agent's sums.
 
 ## Verdict
 
-`partial`. Complete for a(1) to a(4): two producers, two methods, the guide's proofs machine-checked. For a(5) = 17
-the lower bound and the planar half of the upper bound are complete; the non-planar half needs a second,
-separately written search (or a checked proof) before the term counts as verified.
+`complete` for the claim, a(1) = 1, a(2) = 4, a(3) = 9, a(4) = 12, a(5) = 17 (30 Nov 2026). For n ≤ 4: two
+producers, two methods, the guide's proofs machine-checked. For n = 5: the witness tested from the definition; the
+planar half proved twice (the guide's 45 checked refutations, the first agent's search); the non-planar half
+established by two separately written exhaustive searches, each read and replayed whole by the guide. It is a
+computational result with replayable programs, not a formal proof; the limits are listed under "Not covered".

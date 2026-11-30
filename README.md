@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted; no A-number yet** (lab registry, 30 Nov 2026).
 
-- A______, maximum number of points of the n X n X n grid with no five on a sphere (a plane is not a sphere): **candidate** (2026-11-30: the guide's own proofs for n <= 4 and for the planar half at n = 5, 6; the agent's programs read and replayed; repository built; certificate partial). Certificate: partial.
+- A______, maximum number of points of the n X n X n grid with no five on a sphere (a plane is not a sphere): **verified** (2026-11-30: a(5) = 17 confirmed: a second, separately written exhaustive search by a second ChatGPT agent (1,953 parts, 464,020,460 nodes, no non-planar set of 18 points), read, its ledger checked and replayed whole by the guide; certificate complete for n = 1..5). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
@@ -25,7 +25,7 @@ without knowledge of the literature; the question itself was already posed in pr
 | 2 | 4 | exact |
 | 3 | 9 | exact |
 | 4 | 12 | exact |
-| 5 | 17 | lower bound and the planar half of the upper bound checked twice; the non-planar half rests on one program |
+| 5 | 17 | exact |
 | 6 | 20 ≤ a(6) ≤ 29 | bounds |
 
 All the largest sets found so far lie in one plane. Two companions were computed on the way:
@@ -58,17 +58,23 @@ on one sphere about the centre, so a set of 13 points meets every orbit and one 
 (0, 0, 1). Every formula was then audited clause by clause by a second program that shares no code with the first
 (`verification/audit/`).
 
-**The ChatGPT agent's searches (all n ≤ 5, the bounds for n = 6).** An agent working in its own container wrote
+**A ChatGPT agent's searches (all n ≤ 5, the bounds for n = 6).** An agent working in its own container wrote
 exhaustive searches from the definition (`verification/chatgpt/2026-11-30-no5sphere/`): a plain search without
 symmetry for n ≤ 4, a search over all planes, and for n = 5 a clique search with colouring bounds and a symmetry
 reduction on the first three points. The guide read the programs and ran them again from scratch.
 
+**A second agent's search (the non-planar case for n = 5).** A second agent, told to read nothing but its task,
+wrote its own search of "no set of 18 points outside a plane" (`verification/chatgpt/2026-11-30-nonplanar18/`):
+1,953 parts, 464,020,460 nodes, no solution. The guide read it, checked that the parts cover every case, and
+replayed all of it with equal node counts.
+
 ## Verification
 
-See `CERTIFICATE.md`. In short: a(1) to a(4) are established twice, by different methods and different authors, and
-the guide's proofs are machine-checked refutations. For a(5) = 17 the witness and the planar case are checked twice;
-the statement "no set of 18 points outside a plane" rests on the agent's program alone (read and replayed by the
-guide). The verdict is therefore `partial` until a second, separately written search covers that case.
+See `CERTIFICATE.md`; the verdict is `complete` for a(1) to a(5). In short: a(1) to a(4) are established twice, by
+different methods and different authors, and the guide's proofs are machine-checked refutations. For a(5) = 17 the
+witness and the planar case are checked twice, and the statement "no set of 18 points outside a plane" is
+established by two exhaustive searches written separately by two agents, both read and replayed by the guide. That
+last statement has no machine-checked proof; the certificate lists this and the other limits.
 
 ## Prior art and credit
 
@@ -99,9 +105,16 @@ python3 verification/audit/audit_planes.py 5 18 programs/split_5_18_planar
 python3 verification/audit/check_witnesses.py data/witnesses.json
 ```
 
-The agent's programs: `verification/chatgpt/2026-11-30-no5sphere/replay-guide/replay.sh` and `replay2.sh` hold the
-exact commands of the guide's replay (run from a directory with the agent's sources, `round2/` copied as `r2/`),
-and the logs beside them the output.
+The first agent's programs: `verification/chatgpt/2026-11-30-no5sphere/replay-guide/replay.sh` and `replay2.sh`
+hold the exact commands of the guide's replay (run from a directory with the agent's sources, `round2/` copied as
+`r2/`), and the logs beside them the output. The second agent's:
+`verification/chatgpt/2026-11-30-nonplanar18/replay-guide/replay.sh`, then
+
+```sh
+python3 verification/audit/check_ledger.py 5 verification/chatgpt/2026-11-30-nonplanar18/result/parts.tsv
+python3 verification/audit/compare_replay.py PARTS.tsv LOG...     # the ledger against the replay's logs
+g++ -O2 -std=c++17 verification/audit/geometry_sums.cpp -o geometry_sums && ./geometry_sums 5
+```
 
 ## Licence
 
