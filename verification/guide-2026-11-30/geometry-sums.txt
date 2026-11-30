@@ -1,0 +1,8 @@
+n 3: non-collinear triples 2876, non-coplanar quadruples 14632, b3sum 1872, b4sum 59604
+n 4: non-collinear triples 41288, non-coplanar quadruples 570800, b3sum 25440, b4sum 2695512
+n 5: non-collinear triples 315892, non-coplanar quadruples 9017432, b3sum 155640, b4sum 38157644
+first agent, replay log: GENERATED n 3 strict 0 b3sum 1872 b4sum 59604 roots 0 8 20 26
+first agent, replay log: GENERATED n 3 strict 1 b3sum 1872 b4sum 80130 roots 0 8 20 26
+first agent, replay log: GENERATED n 4 strict 0 b3sum 25440 b4sum 2695512 roots 0 8 32 56
+first agent, replay log: GENERATED n 4 strict 1 b3sum 25744 b4sum 3574680 roots 0 8 32 56
+first agent, replay log: GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124

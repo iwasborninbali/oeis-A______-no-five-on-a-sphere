@@ -1,0 +1,6 @@
+parts 1953 (one point 8, two 78, three 1867); canonical one-point prefixes 10
+not canonical or not exhausted: 0; nested: 0; canonical prefixes not covered: 0
+LEDGER COMPLETE
+ledger parts 1953, replayed 1953; missing 0, not in the ledger 0, node counts different 0
+nodes: ledger 464020460, replay 464020460; solutions in the replay 0; FOUND or WITNESS lines 0
+REPLAY EQUAL
