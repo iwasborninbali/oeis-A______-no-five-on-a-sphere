@@ -1,0 +1,108 @@
+SETUP n=5 triples=317750 bytes=635500000
+PART 1:123 EXHAUSTED nodes=1
+COUNTS part=1:123 solutions=0 weighted=0 ms=0
+PART 1:122 EXHAUSTED nodes=1
+COUNTS part=1:122 solutions=0 weighted=0 ms=0
+PART 1:121 EXHAUSTED nodes=1
+COUNTS part=1:121 solutions=0 weighted=0 ms=0
+PART 1:99 EXHAUSTED nodes=1
+COUNTS part=1:99 solutions=0 weighted=0 ms=0
+PART 1:98 EXHAUSTED nodes=1
+COUNTS part=1:98 solutions=0 weighted=0 ms=0
+PART 1:97 EXHAUSTED nodes=2
+COUNTS part=1:97 solutions=0 weighted=0 ms=0
+PART 1:96 EXHAUSTED nodes=4
+COUNTS part=1:96 solutions=0 weighted=0 ms=0
+PART 1:94 EXHAUSTED nodes=7
+COUNTS part=1:94 solutions=0 weighted=0 ms=0
+PART 1:93 EXHAUSTED nodes=13
+COUNTS part=1:93 solutions=0 weighted=0 ms=0
+PART 1:92 EXHAUSTED nodes=22
+COUNTS part=1:92 solutions=0 weighted=0 ms=0
+PART 1:91 EXHAUSTED nodes=29
+COUNTS part=1:91 solutions=0 weighted=0 ms=0
+PART 1:90 EXHAUSTED nodes=46
+COUNTS part=1:90 solutions=0 weighted=0 ms=0
+PART 1:74 EXHAUSTED nodes=104
+COUNTS part=1:74 solutions=0 weighted=0 ms=0
+PART 1:73 EXHAUSTED nodes=121
+COUNTS part=1:73 solutions=0 weighted=0 ms=0
+PART 1:72 EXHAUSTED nodes=172
+COUNTS part=1:72 solutions=0 weighted=0 ms=0
+PART 1:71 EXHAUSTED nodes=221
+COUNTS part=1:71 solutions=0 weighted=0 ms=0
+PART 1:70 EXHAUSTED nodes=492
+COUNTS part=1:70 solutions=0 weighted=0 ms=1
+PART 1:69 EXHAUSTED nodes=710
+COUNTS part=1:69 solutions=0 weighted=0 ms=1
+PART 1:68 EXHAUSTED nodes=1513
+COUNTS part=1:68 solutions=0 weighted=0 ms=4
+PART 1:67 EXHAUSTED nodes=2320
+COUNTS part=1:67 solutions=0 weighted=0 ms=5
+PART 1:66 EXHAUSTED nodes=3094
+COUNTS part=1:66 solutions=0 weighted=0 ms=9
+PART 1:65 EXHAUSTED nodes=5523
+COUNTS part=1:65 solutions=0 weighted=0 ms=10
+PART 1:64 EXHAUSTED nodes=5423
+COUNTS part=1:64 solutions=0 weighted=0 ms=20
+PART 1:63 EXHAUSTED nodes=5550
+COUNTS part=1:63 solutions=0 weighted=0 ms=16
+PART 1:62 EXHAUSTED nodes=6093
+COUNTS part=1:62 solutions=0 weighted=0 ms=14
+PART 1:61 EXHAUSTED nodes=6438
+COUNTS part=1:61 solutions=0 weighted=0 ms=20
+PART 1:60 EXHAUSTED nodes=10206
+COUNTS part=1:60 solutions=0 weighted=0 ms=27
+PART 1:49 EXHAUSTED nodes=93
+COUNTS part=1:49 solutions=0 weighted=0 ms=0
+PART 1:48 EXHAUSTED nodes=32482
+COUNTS part=1:48 solutions=0 weighted=0 ms=83
+PART 1:47 EXHAUSTED nodes=32559
+COUNTS part=1:47 solutions=0 weighted=0 ms=81
+PART 1:46 EXHAUSTED nodes=56118
+COUNTS part=1:46 solutions=0 weighted=0 ms=145
+PART 1:45 EXHAUSTED nodes=203
+COUNTS part=1:45 solutions=0 weighted=0 ms=0
+PART 1:44 EXHAUSTED nodes=89825
+COUNTS part=1:44 solutions=0 weighted=0 ms=221
+PART 1:43 EXHAUSTED nodes=89622
+COUNTS part=1:43 solutions=0 weighted=0 ms=213
+PART 1:42 EXHAUSTED nodes=119880
+COUNTS part=1:42 solutions=0 weighted=0 ms=285
+PART 1:41 EXHAUSTED nodes=131491
+COUNTS part=1:41 solutions=0 weighted=0 ms=325
+PART 1:40 EXHAUSTED nodes=254986
+COUNTS part=1:40 solutions=0 weighted=0 ms=1021
+PART 1:39 EXHAUSTED nodes=399087
+COUNTS part=1:39 solutions=0 weighted=0 ms=1018
+PART 1:38 EXHAUSTED nodes=423018
+COUNTS part=1:38 solutions=0 weighted=0 ms=1153
+PART 1:37 EXHAUSTED nodes=579157
+COUNTS part=1:37 solutions=0 weighted=0 ms=1429
+PART 1:36 EXHAUSTED nodes=590732
+COUNTS part=1:36 solutions=0 weighted=0 ms=1630
+PART 1:35 EXHAUSTED nodes=952939
+COUNTS part=1:35 solutions=0 weighted=0 ms=3986
+PART 1:34 EXHAUSTED nodes=843993
+COUNTS part=1:34 solutions=0 weighted=0 ms=2464
+PART 1:33 EXHAUSTED nodes=633776
+COUNTS part=1:33 solutions=0 weighted=0 ms=2057
+PART 1:32 EXHAUSTED nodes=701164
+COUNTS part=1:32 solutions=0 weighted=0 ms=7372
+PART 1:31 EXHAUSTED nodes=914176
+COUNTS part=1:31 solutions=0 weighted=0 ms=10509
+PART 1:30 EXHAUSTED nodes=952986
+COUNTS part=1:30 solutions=0 weighted=0 ms=5957
+PART 1:23 EXHAUSTED nodes=846277
+COUNTS part=1:23 solutions=0 weighted=0 ms=5133
+PART 1:22 EXHAUSTED nodes=4400816
+COUNTS part=1:22 solutions=0 weighted=0 ms=24039
+PART 1:21 EXHAUSTED nodes=701934
+COUNTS part=1:21 solutions=0 weighted=0 ms=3141
+PART 1:19 EXHAUSTED nodes=628066
+COUNTS part=1:19 solutions=0 weighted=0 ms=2748
+PART 1:18 EXHAUSTED nodes=5489506
+COUNTS part=1:18 solutions=0 weighted=0 ms=24399
+real 122.68
+user 115.88
+sys 1.16
