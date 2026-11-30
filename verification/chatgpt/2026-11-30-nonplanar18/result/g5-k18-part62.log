@@ -1,0 +1,7 @@
+SETUP n=5 triples=317750 bytes=635500000
+PART 62 EXHAUSTED nodes=1
+COUNTS part=62 solutions=0 weighted=0 ms=0
+TOTAL solutions=0 weighted=0
+real 6.31
+user 4.96
+sys 1.34
