@@ -1,3 +1,79 @@
+# Independent recount, 2026-11-30 - COMPLETE computation
+
+## Final continuation result (supersedes the historical checkpoint below)
+
+N3 and N4 confirmed, and N5 confirmed: no non-planar admissible set of 18 points in G5. The 15-point G5 witness remains valid. By retaining an affine basis of four points, any larger non-planar admissible set would contain a non-planar admissible 18-point subset; hence the non-planar maximum of G5 is at most 17 and at least 15. Sizes 16 and 17 were not investigated. This is a completed independent exhaustive computation, not a human-reviewed certificate; the guide's independent reading/rerun under section 4a is outstanding. No other lab source was read, no web or literature search was performed. The original geometry and separate witness checker are unchanged.
+
+### Final partition and coverage proof
+
+The previous 86 completed leaves (8 singletons and 78 pairs) are retained. The 22 pending pairs were each replaced by all canonical sorted three-point prefixes extending that pair, 1867 new leaves in total. Part IDs specify the exact first one, two or three sorted IDs, with ID=25*x+5*y+z. For any canonical full 18-set, all its sorted prefixes are canonical by the prefix lemma proved below. Start at the empty prefix and follow the successive IDs of that set. At every internal prefix the ledger's children are exactly all its one-point canonical extensions; it therefore reaches a leaf in the ledger. Conversely, different leaves are prefix-incomparable, so no sorted 18-set belongs to two leaves. This proves that every canonical case is covered exactly once. checkpoint.py reconstructs this prefix tree, checks every child set independently by direct coordinate permutations/reflections, checks that leaves are canonical, and rejects duplicate completed parts. The audit passed. It also checks each new completion has both a PART and COUNTS line. All 1953 leaves have status EXHAUSTED, nodes recorded, zero solutions and zero weighted solutions; parts.tsv specifies every region and its source. The historical ledger is parts-before-cont1.tsv; n5-triple-parts.txt is the actual new input list. The original interrupted first-point runs and the separate duplicate benchmark are not counted. No incomplete part remains.
+
+| Region | Completed leaves | DFS calls |
+|---|---:|---:|
+| Previous completed regions | 86 | 73232612 |
+| Continuation (all 22 previous pending pairs) | 1867 | 390787848 |
+| Total | 1953 | 464020460 |
+
+Four workers completed 508, 380, 588, 391 new leaves respectively; each exited normally, reported TOTAL solutions=0 weighted=0, and had no WITNESS lines. The driver took 376.23 wall seconds, 1426.48 user seconds, 6.66 system seconds, with four workers on the same machine and compiler as below. The per-part elapsed times are recorded in the four raw logs and in parts.tsv. Node counts count DFS calls, including immediate prunes, and reflect the engine used in each region. They are not counts of individual 18-sets.
+
+### Continuation implementation and additional pruning proofs
+
+search_prefix.cpp includes search.cpp, preserving its exact geometry, graph updates, increasing-ID branching, canonical prefix test, final nonplanarity test and coloring bound. It initializes a fixed prefix by replaying the graph update for each successive point, so all feasible completions are present; failure of this initialization means an already forbidden prefix. It skips only subtrees failing the original necessary tests or the following additional necessary tests:
+
+1. Cached symmetry images: at depth d, images[d][g] is the bitmask of g(P) for the selected prefix P. On choosing v, OR the bit for g(v) and apply exactly the original smallest-differing-bit comparison. On a successful extension all 48 entries of the next row are initialized. Caching changes no mathematical test.
+2. Canonical candidate filter: for canonical P and a cube symmetry g, let j be the first differing ID of P and g(P), or last(P)+1 if equal. If they differ, j belongs to P, not g(P). All original future IDs exceed last(P). A candidate v whose image g(v) is less than j must be absent from g(P), since v is outside P and g is injective; because the earlier entries of P and g(P) agree, g(v) is absent from P as well. In any full extension containing v, some transformed-only point then precedes the first possible original-only difference, making the full set noncanonical. If g(v)=j and the next differing ID k is at most last(P) and belongs to g(P) only, the first original-only difference is filled and the transformed-only point at k cannot be repaired by adding original points; any extra transformed point before k only strengthens the contradiction. Both cases are safe deletions. When g(P)=P the same first rule removes any newly transformed point at or below last(P). This proves the filter cannot delete a point of any canonical completion. The inverse-prefix bitmasks implement exactly these exclusions.
+3. Clique-degree pruning: if need more points are required, any valid extension is a clique of size need in the current compatibility graph. A candidate with fewer than need-1 neighbors among remaining candidates cannot be in such a clique. Delete it and repeat; induction shows no member of a possible clique is removed. If need<=1 this test does nothing. The original cardinality and greedy-coloring tests remain in force.
+
+The optional search_clique.cpp benchmark replaces greedy coloring by a recursively branched clique decision on the pair graph. At each recursive call it partitions vertices into independent classes and lists them in class order. Any clique in the remaining ordered prefix has at most its number of classes. Branch from the last vertex and recurse only on its earlier neighbors; every clique is covered at its greatest ordered vertex. Return false only on exhaustion or an insufficient cardinality/color bound; a 128-node budget returns true (possibly exists), never a rejection. It reproduced both control counts and exhausted 0:2:9 in 21812 ms versus 47761 ms for search_prefix.cpp. It was not used for any additional counted N5 region; the main continuation finished before a switch was needed.
+
+### Additional controls
+
+| Engine | n | k | symmetry | solutions | weighted | wall s |
+|---|---:|---:|---|---:|---:|---:|
+| search_prefix | 3 | 8 | off | 984 | 984 | 0.02 |
+| search_prefix | 3 | 8 | on | 22 | 984 | 0.02 |
+| search_prefix | 3 | 9 | on | 0 | 0 | 0.01 |
+| search_prefix | 4 | 11 | off | 24288 | 24288 | 16.39 |
+| search_prefix | 4 | 11 | on | 506 | 24288 | 2.30 |
+| search_prefix | 4 | 12 | on | 0 | 0 | 0.99 |
+| search_clique | 3 | 8 | on | 22 | 984 | 0.01 |
+| search_clique | 4 | 11 | on | 506 | 24288 | 2.05 |
+
+All 35 additional printed witness records passed the unchanged separate integer-rank checker (checker-cont.log, checker-cont-s0.log, checker-clique.log). The original control logs and their checker outputs are retained. The separate checker verifies witnesses, not the exhaustive search itself.
+
+### Continuation replay and audit
+
+The original checkpoint passed sha256sum -c MANIFEST.sha256 before any modification. The first compilation and control trial were repeated with logs. Commands below were run from /mnt/data/nonplanar unless a cd is indicated; control commands shown with their logged filenames. The 750-second budget was not reached, and all four worker processes exited normally.
+
+```
+g++ -std=c++17 -O3 -march=native -Wall -Wextra result/search_prefix.cpp -o search_prefix
+python result/continue_search.py generate > result/n5-triple-parts.txt
+cp result/parts.tsv result/parts-before-cont1.tsv
+/usr/bin/time -p python result/continue_search.py run 5 18 1 4 result/n5-triple-parts.txt g5-k18-cont1 750 > result/g5-k18-cont1-driver.log 2>&1
+# The preceding driver was launched with nohup and four worker processes during this turn.
+/usr/bin/time -p bash -c "printf '0\n1\n4\n13\n' | ./search_prefix 3 8 1" > result/g3-k8-cont-control.log 2>&1
+/usr/bin/time -p bash -c "printf '0\n1\n5\n21\n' | ./search_prefix 4 11 1" > result/g4-k11-cont-control.log 2>&1
+g++ -std=c++17 -O3 -march=native -Wall -Wextra result/search_clique.cpp -o search_clique
+/usr/bin/time -p bash -c "printf '0\n1\n4\n13\n' | ./search_clique 3 8 1" > result/g3-k8-clique-control.log 2>&1
+/usr/bin/time -p bash -c "printf '0\n1\n5\n21\n' | ./search_clique 4 11 1" > result/g4-k11-clique-control.log 2>&1
+/usr/bin/time -p bash -c "printf '0:2:9\n' | ./search_clique 5 18 1" > result/g5-k18-clique-benchmark.log 2>&1
+# Four additional controls launched concurrently after N5 finished:
+/usr/bin/time -p bash -c 'seq 0 26 | ./search_prefix 3 8 0' > result/g3-k8-cont-s0.log 2>&1
+/usr/bin/time -p bash -c 'seq 0 63 | ./search_prefix 4 11 0' > result/g4-k11-cont-s0.log 2>&1
+/usr/bin/time -p bash -c "printf '0\n1\n4\n13\n' | ./search_prefix 3 9 1" > result/g3-k9-cont-s1.log 2>&1
+/usr/bin/time -p bash -c "printf '0\n1\n5\n21\n' | ./search_prefix 4 12 1" > result/g4-k12-cont-s1.log 2>&1
+python result/checkpoint.py write > result/parts.tsv
+python result/checkpoint.py summary > result/audit-final.log
+cd result
+python checker.py g3-k8-cont-control.log g4-k11-cont-control.log > checker-cont.log
+python checker.py g3-k8-clique-control.log g4-k11-clique-control.log > checker-clique.log
+python checker.py g3-k8-cont-s0.log g4-k11-cont-s0.log > checker-cont-s0.log
+```
+
+Replay the final audit with python checkpoint.py summary from result. It reports 1953 EXHAUSTED, 464020460 completed nodes, solutions 0. python checkpoint.py pending prints nothing; no resume command is needed. To replay the continuation computation, run the driver with the saved n5-triple-parts.txt and a fresh tag in a separate copy of the directory (avoid double-counting duplicate logs). Compiler warnings were the same intentionally unbraced-loop and renamed-unused-main warnings as before, plus an intentionally single-line if/continue followed by declarations. No compiler error. The report's historical section below describes the first turn and its then-incomplete state; its pending counts are no longer current.
+
+## Historical checkpoint (first turn; preserved for provenance)
+
 # Independent recount, 2026-11-30 - PARTIAL
 
 ChatGPT wrote both programs from the definition. Only athanor-oeis/RULES.md was read via GitHub before computation; no other lab files, existing code, web or literature searches. Human guide review/rerun under section 4a is pending.
