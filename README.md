@@ -2,6 +2,10 @@
 
 <!-- oeis-status:begin -->
 **OEIS status: not submitted; no A-number yet** (lab registry, 30 Nov 2026).
+
+- A______, maximum number of points of the n X n X n grid with no five on a sphere (a plane is not a sphere): **candidate** (2026-11-30: the guide's own proofs for n <= 4 and for the planar half at n = 5, 6; the agent's programs read and replayed; repository built; certificate partial). Certificate: partial.
+
+Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
 
 ## Definition
