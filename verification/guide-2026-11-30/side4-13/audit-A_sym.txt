@@ -1,0 +1,6 @@
+split_4_13/A_sym.cnf: 818 variables, 614454 clauses
+  five-point clauses 606648, of them not on one sphere: 0
+  four-point clauses 6360, of them not on one circle: 0
+  point units: forced in [(0, 0, 1)], forced out 0
+  other clauses 1445; equal to the counter 'at least 13 of 64': True
+AUDIT PASSED

@@ -1,0 +1,8 @@
+# rebuilt by the commands in README.md
+programs/split_*/
+programs/split_*.build.txt
+programs/small/
+*.cnf
+*.drat
+__pycache__/
+verification/chatgpt/*.zip

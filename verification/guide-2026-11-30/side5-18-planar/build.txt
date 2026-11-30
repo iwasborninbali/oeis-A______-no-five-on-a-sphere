@@ -1,0 +1,1 @@
+n=5 K=18: spheres 0, circles with >= 4 points 23855, planes 52013, planes with >= 18 points 45

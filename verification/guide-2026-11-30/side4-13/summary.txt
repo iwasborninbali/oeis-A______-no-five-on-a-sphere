@@ -1,0 +1,20 @@
+A: not solved (the non-planar question without the symmetry step was stopped after about 47 minutes without an answer; A_sym below replaces it)
+B_0: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 9da90267a461d1af
+B_1: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 fe1e3b50c3bc50f1
+B_10: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 30dfc1b5fbe3fc12
+B_11: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 003336a609a599ab
+B_12: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 03c098eb582f2a93
+B_13: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 f5fa14b2be8c9502
+B_14: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 f1705091f52aefc0
+B_15: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 0522d9819e9a4514
+B_16: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 02605ffcf89d4c8f
+B_17: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 7c5ab9b18e1c3b0d
+B_2: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 e0e89babd4fa4c67
+B_3: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 1fded39b68fd3fa6
+B_4: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 7ac3c8415c2809cf
+B_5: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 c922ea65fa17b0dc
+B_6: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 b43e5af87885ba11
+B_7: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 6d5f228f09d24687
+B_8: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 9b40bce8fbefcfd4
+B_9: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 3d6e0bb0f0fc9659
+A_sym: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 fdf9691cdb037354

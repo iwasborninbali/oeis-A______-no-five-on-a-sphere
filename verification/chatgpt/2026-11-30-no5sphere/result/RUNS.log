@@ -1,0 +1,233 @@
+Machine: AMD EPYC 9V74 80-Core Processor, 5 logical CPUs, cgroup CPU quota 4, memory limit 4294967296 bytes (4 GiB). g++ Debian 14.2.0-19. UTC session 2026-11-29 20:29:35 to 20:47.
+This is a compact log of actual runs (intermediate improvements and SECOND lines omitted except checkpoint). Times are /usr/bin/time -p real/user/sys seconds.
+=== sphere-small.log ===
+DONE dim 3 n 1 best 1 target 0 nodes 2 solutions 0 orbits 0
+real 0.00
+user 0.00
+sys 0.00
+DONE dim 3 n 2 best 4 target 0 nodes 17 solutions 0 orbits 0
+real 0.00
+user 0.00
+sys 0.00
+DONE dim 3 n 3 best 9 target 0 nodes 36505 solutions 0 orbits 0
+real 0.00
+user 0.00
+sys 0.00
+=== sphere4.log ===
+DONE dim 3 n 4 best 12 target 0 nodes 110243303 solutions 0 orbits 0
+real 5.13
+user 5.11
+sys 0.01
+=== count3.log ===
+DONE dim 3 n 3 best 9 target 9 nodes 66940 solutions 9 orbits 2
+real 0.00
+user 0.00
+sys 0.00
+=== counts124.log ===
+DONE dim 3 n 1 best 1 target 1 nodes 2 solutions 1 orbits 1
+real 0.00
+user 0.00
+sys 0.00
+DONE dim 3 n 2 best 4 target 4 nodes 126 solutions 70 orbits 6
+real 0.00
+user 0.00
+sys 0.00
+DONE dim 3 n 4 best 12 target 12 nodes 150348696 solutions 618 orbits 33
+real 7.40
+user 7.38
+sys 0.00
+=== circle.log ===
+DONE dim 2 n 1 best 1 target 0 nodes 2 solutions 0 orbits 0
+real 0.00
+user 0.00
+sys 0.00
+DONE dim 2 n 2 best 3 target 0 nodes 4 solutions 0 orbits 0
+real 0.00
+user 0.00
+sys 0.00
+DONE dim 2 n 3 best 5 target 0 nodes 82 solutions 0 orbits 0
+real 0.00
+user 0.00
+sys 0.00
+DONE dim 2 n 4 best 7 target 0 nodes 937 solutions 0 orbits 0
+real 0.00
+user 0.00
+sys 0.00
+DONE dim 2 n 5 best 9 target 0 nodes 24320 solutions 0 orbits 0
+real 0.00
+user 0.00
+sys 0.00
+DONE dim 2 n 6 best 11 target 0 nodes 643699 solutions 0 orbits 0
+real 0.02
+user 0.02
+sys 0.00
+DONE dim 2 n 7 best 14 target 0 nodes 11733407 solutions 0 orbits 0
+real 0.41
+user 0.40
+sys 0.00
+=== independent3.log ===
+all masks 134217728 forbidden five-sets 13788
+0 1
+1 27
+2 351
+3 2925
+4 17550
+5 66942
+6 116104
+7 43668
+8 1077
+9 9
+10 0
+11 0
+12 0
+13 0
+14 0
+15 0
+16 0
+17 0
+18 0
+19 0
+20 0
+21 0
+22 0
+23 0
+24 0
+25 0
+26 0
+27 0
+maximum 9 witness (0,0,0) (0,0,1) (0,0,2) (0,1,0) (0,1,1) (0,1,2) (0,2,0) (0,2,1) (0,2,2)
+real 0.63
+user 0.50
+sys 0.13
+=== verify_witnesses.log ===
+sphere 1 size 1 checked subsets 0 PASS
+sphere 2 size 4 checked subsets 0 PASS
+sphere 3 size 9 checked subsets 126 PASS
+sphere 4 size 12 checked subsets 792 PASS
+sphere 5 size 17 checked subsets 6188 PASS
+sphere 6 size 20 checked subsets 15504 PASS
+circle 1 size 1 checked subsets 0 PASS
+circle 2 size 3 checked subsets 0 PASS
+circle 3 size 5 checked subsets 5 PASS
+circle 4 size 7 checked subsets 35 PASS
+circle 5 size 9 checked subsets 126 PASS
+circle 6 size 11 checked subsets 330 PASS
+circle 7 size 14 checked subsets 1001 PASS
+real 0.89
+user 1.11
+sys 0.08
+=== planar5.log ===
+plane types 1161
+plane 0,1,1,0 points 25 circles 26
+plane 0,0,1,2 points 25 circles 25
+plane 0,0,1,1 points 25 circles 25
+plane 0,0,1,0 points 25 circles 25
+plane 0,1,1,1 points 20 circles 13
+plane 1,1,1,0 points 19 circles 15
+plane 1,1,1,1 points 18 circles 14
+DONE planar max 17 nodes 59955
+real 0.02
+user 0.02
+sys 0.00
+=== planar6.log ===
+plane types 6397
+plane 0,1,1,0 points 36 circles 73
+plane 0,0,1,5 points 36 circles 75
+plane 0,0,1,3 points 36 circles 75
+plane 0,0,1,1 points 36 circles 75
+plane 0,1,1,2 points 30 circles 42
+plane 1,1,1,1 points 27 circles 57
+plane 1,1,1,3 points 25 circles 46
+plane 0,1,1,4 points 24 circles 23
+plane 1,1,1,5 points 21 circles 17
+DONE planar max 20 nodes 19918637
+real 0.75
+user 0.59
+sys 0.00
+=== orbit_integer-replay.log ===
+n 5 types [(0, 0, 0), (0, 0, 2), (0, 0, 4), (0, 2, 2), (0, 2, 4), (0, 4, 4), (2, 2, 2), (2, 2, 4), (2, 4, 4), (4, 4, 4)] caps [1, 4, 4, 4, 4, 4, 4, 4, 4, 4] constraints 602 vectors 3906250 tested 490381 upper 23 feasible orbit vector (0, 1, 0, 4, 4, 2, 0, 4, 4, 4)
+n 6 types [(1, 1, 1), (1, 1, 3), (1, 1, 5), (1, 3, 3), (1, 3, 5), (1, 5, 5), (3, 3, 3), (3, 3, 5), (3, 5, 5), (5, 5, 5)] caps [4, 4, 4, 4, 4, 4, 4, 4, 4, 4] constraints 1470 vectors 9765625 tested 212406 upper 29 feasible orbit vector (2, 4, 0, 3, 4, 3, 2, 4, 4, 3)
+real 3.34
+user 3.24
+sys 0.29
+=== patterns22.log ===
+n 5 types [(0, 0, 0), (0, 0, 2), (0, 0, 4), (0, 2, 2), (0, 2, 4), (0, 4, 4), (2, 2, 2), (2, 2, 4), (2, 4, 4), (4, 4, 4)] caps [1, 4, 4, 4, 4, 4, 4, 4, 4, 4] constraints 602 vectors 3906250 tested 261540 upper 22 feasible orbit vector (1, 3, 3, 0, 2, 2, 0, 4, 4, 3)
+real 1.85
+user 2.05
+sys 0.11
+=== patterns21.log ===
+n 5 types [(0, 0, 0), (0, 0, 2), (0, 0, 4), (0, 2, 2), (0, 2, 4), (0, 4, 4), (2, 2, 2), (2, 2, 4), (2, 4, 4), (4, 4, 4)] caps [1, 4, 4, 4, 4, 4, 4, 4, 4, 4] constraints 602 vectors 3906250 tested 305325 upper 21 feasible orbit vector (1, 4, 3, 0, 0, 2, 0, 4, 4, 3)
+real 3.60
+user 3.93
+sys 0.08
+=== nonplanar5-replay18.log ===
+forbidden circles 38910 noncoplanar-first-four sphere five-sets 7485258 roots 0 8 32 56 64 76 100 112 118 124
+best global shell bound 33
+START root 2 index 32
+UNSAT root 2 nodes 3019562 elapsed_ms 8258
+START root 3 index 56
+UNSAT root 3 nodes 45613 elapsed_ms 73
+START root 4 index 64
+UNSAT root 4 nodes 8183 elapsed_ms 6
+START root 5 index 76
+UNSAT root 5 nodes 1 elapsed_ms 0
+START root 6 index 100
+UNSAT root 6 nodes 1 elapsed_ms 0
+START root 7 index 112
+UNSAT root 7 nodes 1 elapsed_ms 0
+START root 8 index 118
+UNSAT root 8 nodes 1 elapsed_ms 0
+START root 9 index 124
+UNSAT root 9 nodes 1 elapsed_ms 0
+DONE target 18 roots 2..10 nodes 3073363 color_prunes 2018309
+real 9.77
+user 9.28
+sys 0.44
+=== nonplanar5-22-0.log ===
+forbidden circles 38910 noncoplanar-first-four sphere five-sets 7485258 roots 0 8 32 56 64 76 100 112 118 124
+best global shell bound 33
+patterns 1237
+START root 0 index 0
+second range 0..125
+UNSAT root 0 nodes 4900497 elapsed_ms 19914
+DONE target 22 roots 0..1 nodes 4900497 color_prunes 289569
+real 21.05
+user 20.75
+sys 0.24
+=== nonplanar5-22-1.log ===
+forbidden circles 38910 noncoplanar-first-four sphere five-sets 7485258 roots 0 8 32 56 64 76 100 112 118 124
+best global shell bound 33
+patterns 1237
+START root 1 index 8
+second range 0..125
+UNSAT root 1 nodes 1 elapsed_ms 0
+DONE target 22 roots 1..2 nodes 1 color_prunes 0
+real 1.06
+user 0.83
+sys 0.22
+=== nonplanar5-21-1.log ===
+forbidden circles 38910 noncoplanar-first-four sphere five-sets 7485258 roots 0 8 32 56 64 76 100 112 118 124
+best global shell bound 33
+patterns 6591
+START root 1 index 8
+second range 0..125
+UNSAT root 1 nodes 1 elapsed_ms 0
+DONE target 21 roots 1..2 nodes 1 color_prunes 0
+real 1.14
+user 0.88
+sys 0.24
+=== nonplanar5-21-0.log ===
+forbidden circles 38910 noncoplanar-first-four sphere five-sets 7485258 roots 0 8 32 56 64 76 100 112 118 124
+best global shell bound 33
+patterns 6591
+START root 0 index 0
+second range 0..125
+SECOND 0 1 nodes 8622864
+SECOND 0 2 nodes 8622865
+SECOND 0 3 nodes 12660366
+SECOND 0 4 nodes 12660367
+SECOND 0 5 nodes 12660368
+SECOND 0 6 nodes 12660369
+real 226.92
+user 226.51
+sys 0.27

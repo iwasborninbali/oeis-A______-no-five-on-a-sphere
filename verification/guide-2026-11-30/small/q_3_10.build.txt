@@ -1,0 +1,1 @@
+n=3 strict=False k=10: points 27, spheres with >= 5 grid points 849, planes with >= 5 0, largest sphere 12, clauses 14212, variables 252

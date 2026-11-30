@@ -1,0 +1,16 @@
+A: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 7c81cc3dc0b0d2a3
+B_0: s SATISFIABLE | proof: - | cnf sha256 987d3c0c1cf3dac1
+B_1: s SATISFIABLE | proof: - | cnf sha256 4572aa734ab6313d
+B_10: s SATISFIABLE | proof: - | cnf sha256 67eccf08d0bb0b60
+B_11: s SATISFIABLE | proof: - | cnf sha256 f8637dcbc0978540
+B_12: s SATISFIABLE | proof: - | cnf sha256 14671a11c0a052dd
+B_13: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 f6547ce8ce6146d3
+B_14: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 e01745285aede3a5
+B_2: s SATISFIABLE | proof: - | cnf sha256 96709ca9ff9a52ee
+B_3: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 0b1bb7c6272765b6
+B_4: s SATISFIABLE | proof: - | cnf sha256 b120c249d9fb0111
+B_5: s SATISFIABLE | proof: - | cnf sha256 c1a69e6a4d87e02a
+B_6: s SATISFIABLE | proof: - | cnf sha256 44e3c39693d19f8b
+B_7: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 697b1586f45a4524
+B_8: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 ff5ea6b2e3151092
+B_9: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 1aae1c46ea349df9

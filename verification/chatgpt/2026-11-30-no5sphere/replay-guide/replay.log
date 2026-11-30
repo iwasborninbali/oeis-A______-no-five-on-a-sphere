@@ -1,0 +1,213 @@
+# replay started 2026-11-30T04:13:54Z on the lab server, g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2b9e0fdc398ed3338f399babadd4560fa5272025a7d3c63b5cf4c226a07c75a7  circle2.cpp
+6a44a3909b7be539e9cae1dc0df91c93d320cc9eef641b8cf2fc3d1f663a71cc  cubic2plus.cpp
+981ea740acda04f21d7544d7dbf7091b200b1a1a94e17aa302a38e8b63932919  cubic2resume.cpp
+
+$ ./search 3 1
+constraints 0 maxsize 0
+partitions 0
+DONE dim 3 n 1 best 1 target 0 nodes 2 solutions 0 orbits 0
+ (0,0,0)
+[seconds 0]
+
+$ ./search 3 2
+constraints 1 maxsize 8
+partitions 1
+DONE dim 3 n 2 best 4 target 0 nodes 17 solutions 0 orbits 0
+ (0,0,0) (0,0,1) (0,1,0) (0,1,1)
+[seconds 0]
+
+$ ./search 3 3
+constraints 865 maxsize 12
+partitions 69
+DONE dim 3 n 3 best 9 target 0 nodes 36505 solutions 0 orbits 0
+ (0,0,0) (0,0,1) (0,0,2) (0,1,0) (0,1,1) (0,1,2) (0,2,0) (0,2,1) (0,2,2)
+[seconds 0]
+
+$ ./search 3 4
+constraints 33136 maxsize 24
+partitions 343
+DONE dim 3 n 4 best 12 target 0 nodes 110243303 solutions 0 orbits 0
+ (0,0,0) (0,0,1) (0,0,2) (0,0,3) (1,1,0) (1,1,1) (1,1,2) (1,1,3) (2,2,0) (2,2,3) (3,3,0) (3,3,3)
+[seconds 16]
+
+$ ./search 3 2 4
+constraints 1 maxsize 8
+partitions 1
+DONE dim 3 n 2 best 4 target 4 nodes 126 solutions 70 orbits 6
+ (0,0,0) (0,0,1) (0,1,0) (0,1,1)
+[seconds 0]
+
+$ ./search 3 3 9
+constraints 865 maxsize 12
+partitions 69
+DONE dim 3 n 3 best 9 target 9 nodes 66940 solutions 9 orbits 2
+ (0,0,0) (0,0,1) (0,0,2) (0,1,0) (0,1,1) (0,1,2) (0,2,0) (0,2,1) (0,2,2)
+[seconds 0]
+
+$ ./search 3 4 12
+constraints 33136 maxsize 24
+partitions 343
+DONE dim 3 n 4 best 12 target 12 nodes 150348696 solutions 618 orbits 33
+ (0,0,0) (0,0,1) (0,0,2) (0,0,3) (1,1,0) (1,1,1) (1,1,2) (1,1,3) (2,2,0) (2,2,3) (3,3,0) (3,3,3)
+[seconds 22]
+
+$ ./planar5
+plane types 1161
+plane 0,1,1,0 points 25 circles 26
+plane 0,0,1,2 points 25 circles 25
+plane 0,0,1,1 points 25 circles 25
+plane 0,0,1,0 points 25 circles 25
+plane 0,1,1,1 points 20 circles 13
+plane 1,1,1,0 points 19 circles 15
+plane 1,1,1,1 points 18 circles 14
+DONE planar max 17 nodes 59955
+[seconds 0]
+
+$ ./planar_more 4
+plane types 190
+plane 0,1,1,0 points 16 circles 6
+plane 0,0,1,3 points 16 circles 5
+plane 0,0,1,1 points 16 circles 5
+DONE planar max 12 nodes 1042
+[seconds 0]
+
+$ ./planar_more 6
+plane types 6397
+plane 0,1,1,0 points 36 circles 73
+plane 0,0,1,5 points 36 circles 75
+plane 0,0,1,3 points 36 circles 75
+plane 0,0,1,1 points 36 circles 75
+plane 0,1,1,2 points 30 circles 42
+plane 1,1,1,1 points 27 circles 57
+plane 1,1,1,3 points 25 circles 46
+plane 0,1,1,4 points 24 circles 23
+plane 1,1,1,5 points 21 circles 17
+DONE planar max 20 nodes 19918637
+[seconds 3]
+
+$ r2/cubic2 3 0 9
+GENERATED n 3 strict 0 b3sum 1872 b4sum 59604 roots 0 8 20 26
+START root 0 index 0
+UNSAT root 0 nodes 344 elapsed_ms 0
+START root 1 index 8
+UNSAT root 1 nodes 41 elapsed_ms 0
+START root 2 index 20
+UNSAT root 2 nodes 1 elapsed_ms 0
+START root 3 index 26
+UNSAT root 3 nodes 1 elapsed_ms 0
+DONE n 3 strict 0 target 9 roots 0..4 nodes 387 color_prunes 269
+[seconds 0]
+
+$ r2/cubic2 3 0 8
+GENERATED n 3 strict 0 b3sum 1872 b4sum 59604 roots 0 8 20 26
+START root 0 index 0
+FOUND 8 (0,0,0) (0,0,2) (0,2,0) (1,2,2) (2,2,1) (0,1,1) (1,0,1) (1,1,1)
+SAT root 0 nodes 18
+[seconds 0]
+
+$ r2/cubic2 4 0 12
+GENERATED n 4 strict 0 b3sum 25440 b4sum 2695512 roots 0 8 32 56
+START root 0 index 0
+UNSAT root 0 nodes 137290 elapsed_ms 625
+START root 1 index 8
+UNSAT root 1 nodes 6130 elapsed_ms 27
+START root 2 index 32
+UNSAT root 2 nodes 1 elapsed_ms 0
+START root 3 index 56
+UNSAT root 3 nodes 1 elapsed_ms 0
+DONE n 4 strict 0 target 12 roots 0..4 nodes 143422 color_prunes 131396
+[seconds 1]
+
+$ r2/cubic2 4 0 11
+GENERATED n 4 strict 0 b3sum 25440 b4sum 2695512 roots 0 8 32 56
+START root 0 index 0
+FOUND 11 (0,0,0) (0,0,3) (0,3,0) (0,3,2) (2,3,3) (3,2,3) (1,0,1) (2,3,1) (3,2,2) (1,2,2) (2,2,2)
+SAT root 0 nodes 11
+[seconds 0]
+
+$ r2/cubic2 3 1 9
+GENERATED n 3 strict 1 b3sum 1872 b4sum 80130 roots 0 8 20 26
+START root 0 index 0
+UNSAT root 0 nodes 241 elapsed_ms 0
+START root 1 index 8
+UNSAT root 1 nodes 38 elapsed_ms 0
+START root 2 index 20
+UNSAT root 2 nodes 1 elapsed_ms 0
+START root 3 index 26
+UNSAT root 3 nodes 1 elapsed_ms 0
+DONE n 3 strict 1 target 9 roots 0..4 nodes 281 color_prunes 163
+[seconds 0]
+
+$ r2/cubic2 3 1 8
+GENERATED n 3 strict 1 b3sum 1872 b4sum 80130 roots 0 8 20 26
+START root 0 index 0
+FOUND 8 (0,0,0) (0,0,2) (0,2,0) (1,2,2) (2,1,2) (0,1,1) (1,1,0) (1,1,1)
+SAT root 0 nodes 10
+[seconds 0]
+
+$ r2/cubic2 4 1 12
+GENERATED n 4 strict 1 b3sum 25744 b4sum 3574680 roots 0 8 32 56
+START root 0 index 0
+UNSAT root 0 nodes 66865 elapsed_ms 260
+START root 1 index 8
+UNSAT root 1 nodes 3871 elapsed_ms 17
+START root 2 index 32
+UNSAT root 2 nodes 1 elapsed_ms 0
+START root 3 index 56
+UNSAT root 3 nodes 1 elapsed_ms 0
+DONE n 4 strict 1 target 12 roots 0..4 nodes 70738 color_prunes 62177
+[seconds 0]
+
+$ r2/cubic2 4 1 11
+GENERATED n 4 strict 1 b3sum 25744 b4sum 3574680 roots 0 8 32 56
+START root 0 index 0
+FOUND 11 (0,0,0) (0,0,3) (0,3,0) (0,3,1) (2,3,3) (3,0,2) (1,3,2) (2,1,3) (3,1,1) (1,1,1) (2,2,1)
+SAT root 0 nodes 266
+[seconds 1]
+
+$ r2/cubic2plus 5 0 18 1 10
+GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124
+START root 1 index 8 second range 0..125
+UNSAT root 1 nodes 9874668 elapsed_ms 409018
+START root 2 index 32 second range 0..125
+UNSAT root 2 nodes 197989 elapsed_ms 5225
+START root 3 index 56 second range 0..125
+UNSAT root 3 nodes 6584 elapsed_ms 115
+START root 4 index 64 second range 0..125
+UNSAT root 4 nodes 1590 elapsed_ms 19
+START root 5 index 76 second range 0..125
+UNSAT root 5 nodes 1 elapsed_ms 0
+START root 6 index 100 second range 0..125
+UNSAT root 6 nodes 1 elapsed_ms 0
+START root 7 index 112 second range 0..125
+UNSAT root 7 nodes 1 elapsed_ms 0
+START root 8 index 118 second range 0..125
+UNSAT root 8 nodes 1 elapsed_ms 0
+START root 9 index 124 second range 0..125
+UNSAT root 9 nodes 1 elapsed_ms 0
+DONE n 5 strict 0 target 18 roots 1..10 nodes 10080836 color_prunes 6505536
+[seconds 421]
+
+$ r2/cubic2plus 5 0 18 0 1 1 12
+GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124
+START root 0 index 0 second range 1..12
+UNSAT root 0 nodes 33949784 elapsed_ms 1368843
+DONE n 5 strict 0 target 18 roots 0..1 nodes 33949784 color_prunes 20342743
+[seconds 1375]
+
+$ r2/cubic2resume 5 0 18 0 1 12 20
+GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124
+START root 0 index 0 second range 12..20
+UNSAT root 0 nodes 10148228 elapsed_ms 236807
+DONE n 5 strict 0 target 18 roots 0..1 nodes 10148228 color_prunes 10021507
+[seconds 243]
+
+$ r2/cubic2resume 5 0 18 0 1 20 125
+GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124
+START root 0 index 0 second range 20..125
+UNSAT root 0 nodes 2907932 elapsed_ms 67857
+DONE n 5 strict 0 target 18 roots 0..1 nodes 2907932 color_prunes 2830120
+[seconds 73]
+
+# replay finished 2026-11-30T04:50:05Z

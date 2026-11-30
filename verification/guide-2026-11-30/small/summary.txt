@@ -1,0 +1,6 @@
+n=2 K=5 sphere-only: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 b4660373039824eb
+n=3 K=10 sphere-only: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 8640b00784cf9845
+n=2 K=4 sphere-only: s SATISFIABLE | proof: - | cnf sha256 6468f6029cf59cdc
+n=3 K=9 sphere-only: s SATISFIABLE | proof: - | cnf sha256 9358c4af135f5dc3
+n=3 K=9 --strict: s UNSATISFIABLE | proof: s VERIFIED | cnf sha256 471ff3c6ff7cd94e
+n=3 K=8 --strict: s SATISFIABLE | proof: - | cnf sha256 398591ec0f398914

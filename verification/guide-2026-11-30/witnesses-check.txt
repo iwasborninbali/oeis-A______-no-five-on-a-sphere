@@ -1,0 +1,13 @@
+witnesses.json sphere n=1: 1 points in one plane: True -> ACCEPTED
+witnesses.json sphere n=2: 4 points in one plane: True -> ACCEPTED
+witnesses.json sphere n=3: 9 points in one plane: True -> ACCEPTED
+witnesses.json sphere n=4: 12 points in one plane: True -> ACCEPTED
+witnesses.json sphere n=5: 17 points in one plane: True -> ACCEPTED
+witnesses.json sphere n=6: 20 points in one plane: True -> ACCEPTED
+witnesses.json nonplanar-A n=3: 8 points in one plane: False -> ACCEPTED
+witnesses.json nonplanar-A n=4: 11 points in one plane: False -> ACCEPTED
+witnesses.json nonplanar-A n=5: 15 points in one plane: False -> ACCEPTED
+witnesses.json C n=3: 8 points in one plane: False -> ACCEPTED
+witnesses.json C n=4: 11 points in one plane: False -> ACCEPTED
+witnesses.json C n=5: 14 points in one plane: False -> ACCEPTED
+witnesses.json C n=6: 17 points in one plane: False -> ACCEPTED

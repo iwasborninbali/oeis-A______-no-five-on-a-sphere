@@ -1,0 +1,1 @@
+n=4 K=11: spheres 32964, circles with >= 4 points 3772, planes 7502, planes with >= 11 points 38

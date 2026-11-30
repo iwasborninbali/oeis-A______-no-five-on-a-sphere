@@ -1,0 +1,7 @@
+orbit of (0, 0, 0): 8 points, squared distances to the centre: ['27/4']
+orbit of (0, 0, 1): 24 points, squared distances to the centre: ['19/4']
+orbit of (0, 1, 1): 24 points, squared distances to the centre: ['11/4']
+orbit of (1, 1, 1): 8 points, squared distances to the centre: ['3/4']
+4 orbits, each on one sphere about the centre: True; K = 13 > 4 * 3 = 12: True
+the point (0, 0, 1) lies in an orbit of 24 points
+ASSUMPTION ALLOWED

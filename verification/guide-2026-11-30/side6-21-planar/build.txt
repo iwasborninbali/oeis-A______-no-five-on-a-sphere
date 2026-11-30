@@ -1,0 +1,1 @@
+n=6 K=21: spheres 0, circles with >= 4 points 102124, planes 297464, planes with >= 21 points 72

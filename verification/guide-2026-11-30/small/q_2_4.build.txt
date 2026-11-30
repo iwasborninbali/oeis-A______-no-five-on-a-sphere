@@ -1,0 +1,1 @@
+n=2 strict=False k=4: points 8, spheres with >= 5 grid points 1, planes with >= 5 0, largest sphere 8, clauses 101, variables 34

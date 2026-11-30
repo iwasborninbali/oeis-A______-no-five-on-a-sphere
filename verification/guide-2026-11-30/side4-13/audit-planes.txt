@@ -1,0 +1,20 @@
+B_0.cnf: allowed 16 points, a whole plane section: True; five-point clauses 80, not on one circle: 0; counter exact: True
+B_1.cnf: allowed 16 points, a whole plane section: True; five-point clauses 80, not on one circle: 0; counter exact: True
+B_10.cnf: allowed 16 points, a whole plane section: True; five-point clauses 16, not on one circle: 0; counter exact: True
+B_11.cnf: allowed 16 points, a whole plane section: True; five-point clauses 16, not on one circle: 0; counter exact: True
+B_12.cnf: allowed 16 points, a whole plane section: True; five-point clauses 80, not on one circle: 0; counter exact: True
+B_13.cnf: allowed 16 points, a whole plane section: True; five-point clauses 80, not on one circle: 0; counter exact: True
+B_14.cnf: allowed 16 points, a whole plane section: True; five-point clauses 80, not on one circle: 0; counter exact: True
+B_15.cnf: allowed 16 points, a whole plane section: True; five-point clauses 80, not on one circle: 0; counter exact: True
+B_16.cnf: allowed 16 points, a whole plane section: True; five-point clauses 16, not on one circle: 0; counter exact: True
+B_17.cnf: allowed 16 points, a whole plane section: True; five-point clauses 16, not on one circle: 0; counter exact: True
+B_2.cnf: allowed 16 points, a whole plane section: True; five-point clauses 80, not on one circle: 0; counter exact: True
+B_3.cnf: allowed 16 points, a whole plane section: True; five-point clauses 80, not on one circle: 0; counter exact: True
+B_4.cnf: allowed 16 points, a whole plane section: True; five-point clauses 16, not on one circle: 0; counter exact: True
+B_5.cnf: allowed 16 points, a whole plane section: True; five-point clauses 80, not on one circle: 0; counter exact: True
+B_6.cnf: allowed 16 points, a whole plane section: True; five-point clauses 80, not on one circle: 0; counter exact: True
+B_7.cnf: allowed 16 points, a whole plane section: True; five-point clauses 80, not on one circle: 0; counter exact: True
+B_8.cnf: allowed 16 points, a whole plane section: True; five-point clauses 80, not on one circle: 0; counter exact: True
+B_9.cnf: allowed 16 points, a whole plane section: True; five-point clauses 16, not on one circle: 0; counter exact: True
+plane sections with at least 13 points, by brute force: 18; met in the files: 18; the same sets: True
+AUDIT PASSED

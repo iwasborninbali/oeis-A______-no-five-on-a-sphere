@@ -1,0 +1,230 @@
+Machine: AMD EPYC 9V74, 5 logical CPUs, CPU quota 4, cgroup memory 4294967296 bytes; GCC 14.2.0.
+Round 2 UTC 2026-11-29 21:03 to 21:24. All arithmetic exact; timings are wall seconds unless noted.
+Compact original output; intermediate best/SECOND lines omitted except coverage checkpoints.
+Derived source hashes:
+2b9e0fdc398ed3338f399babadd4560fa5272025a7d3c63b5cf4c226a07c75a7  circle2.cpp
+6a44a3909b7be539e9cae1dc0df91c93d320cc9eef641b8cf2fc3d1f663a71cc  cubic2plus.cpp
+981ea740acda04f21d7544d7dbf7091b200b1a1a94e17aa302a38e8b63932919  cubic2resume.cpp
+6e103bc77e8fd9967bc0211c49a8e2db9117d86709db1ce65e1787a66ab3ff71  strict3.cpp
+
+Planar (command, best, nodes, real seconds):
+./circle2 2 1 0 0 | 1 | 2 | 0.00
+./circle2 2 1 0 1 | 1 | 2 | 0.00
+./circle2 2 2 0 0 | 3 | 4 | 0.00
+./circle2 2 2 0 1 | 3 | 4 | 0.00
+./circle2 2 3 0 0 | 5 | 82 | 0.00
+./circle2 2 3 0 1 | 5 | 82 | 0.00
+./circle2 2 4 0 0 | 7 | 937 | 0.00
+./circle2 2 4 0 1 | 7 | 838 | 0.00
+./circle2 2 5 0 0 | 9 | 24320 | 0.00
+./circle2 2 5 0 1 | 9 | 20069 | 0.00
+./circle2 2 6 0 0 | 11 | 643699 | 0.02
+./circle2 2 6 0 1 | 11 | 496823 | 0.02
+./circle2 2 7 0 0 | 14 | 11733407 | 0.41
+./circle2 2 7 0 1 | 14 | 8548658 | 0.30
+
+Small cubic (command, DONE/FOUND summary, real seconds):
+./cubic2 3 0 9 | DONE n 3 strict 0 target 9 roots 0..4 nodes 387 color_prunes 269 | 0.00
+./cubic2 3 1 9 | DONE n 3 strict 1 target 9 roots 0..4 nodes 281 color_prunes 163 | 0.00
+./cubic2 3 0 8 | FOUND 8 (0,0,0) (0,0,2) (0,2,0) (1,2,2) (2,2,1) (0,1,1) (1,0,1) (1,1,1) | 0.00
+./cubic2 3 1 8 | FOUND 8 (0,0,0) (0,0,2) (0,2,0) (1,2,2) (2,1,2) (0,1,1) (1,1,0) (1,1,1) | 0.00
+./cubic2 4 0 12 | DONE n 4 strict 0 target 12 roots 0..4 nodes 143422 color_prunes 131396 | 0.33
+./cubic2 4 1 12 | DONE n 4 strict 1 target 12 roots 0..4 nodes 70738 color_prunes 62177 | 0.21
+./cubic2 4 0 11 | FOUND 11 (0,0,0) (0,0,3) (0,3,0) (0,3,2) (2,3,3) (3,2,3) (1,0,1) (2,3,1) (3,2,2) (1,2,2) (2,2,2) | 0.11
+./cubic2 4 1 11 | FOUND 11 (0,0,0) (0,0,3) (0,3,0) (0,3,1) (2,3,3) (3,0,2) (1,3,2) (2,1,3) (3,1,1) (1,1,1) (2,2,1) | 0.15
+
+=== cubic-5-1-14.log ===
+COMMAND ./cubic2 5 1 14
+GENERATED n 5 strict 1 b3sum 158156 b4sum 51507715 roots 0 8 32 56 64 76 100 112 118 124
+FOUND 14 (0,0,0) (0,0,4) (0,4,0) (4,0,3) (1,1,4) (4,3,1) (3,1,1) (2,4,4) (0,3,2) (1,2,0) (2,0,3) (1,1,2) (3,2,3) (2,3,2)
+SAT root 0 nodes 191797
+real 5.18
+
+=== planar5-replay.log ===
+DONE planar max 17 nodes 59955
+real 0.02
+
+=== strict3.log ===
+all masks 134217728 forbidden five-sets 16026
+maximum 8 witness (0,0,2) (0,1,1) (0,2,0) (0,2,2) (1,0,0) (1,1,1) (1,2,1) (2,0,1)
+real 0.65
+counts by cardinality 0..27: 1,27,351,2925,17550,64704,100220,19584,144,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+
+=== check2.log ===
+circle 1 1 0 PASS
+circle 2 3 0 PASS
+circle 3 5 5 PASS
+circle 4 7 35 PASS
+circle 5 9 126 PASS
+circle 6 11 330 PASS
+circle 7 14 1001 PASS
+circle-line 1 1 0 PASS
+circle-line 2 3 0 PASS
+circle-line 3 5 5 PASS
+circle-line 4 7 35 PASS
+circle-line 5 9 126 PASS
+circle-line 6 11 330 PASS
+circle-line 7 14 1001 PASS
+C 1 1 0 PASS
+C 2 4 0 PASS
+C 3 8 56 PASS
+C 4 11 462 PASS
+C 5 14 2002 PASS
+C 6 17 6188 PASS
+nonplanar-A 3 8 56 PASS
+nonplanar-A 4 11 462 PASS
+nonplanar-A 5 15 3003 PASS
+real 0.97
+user 0.96
+sys 0.07
+
+=== greedy6.log ===
+COMMAND ./greedy6 6 1 200000 18 42
+BEST 17 iter 5670 (4,5,0) (3,5,4) (1,0,5) (5,1,3) (0,5,1) (0,0,0) (0,1,2) (4,2,0) (1,3,3) (5,1,4) (4,4,5) (1,0,4) (2,2,5) (4,4,3) (0,5,5) (1,2,1) (5,4,0)
+DONE best 17
+real 145.22
+
+=== greedyA5b.log ===
+COMMAND ./greedy6 5 0 400000 15 2026
+BEST 15 iter 1396 (0,3,0) (2,3,1) (0,0,2) (0,4,4) (1,0,1) (1,4,0) (2,1,1) (4,0,0) (3,1,3) (3,2,2) (2,0,0) (4,4,4) (3,0,4) (4,3,2) (0,2,3)
+DONE best 15
+real 0.48
+
+=== plus-A18-r1-9.log ===
+COMMAND ./cubic2plus 5 0 18 1 10
+GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124
+UNSAT root 1 nodes 9874668 elapsed_ms 144981
+UNSAT root 2 nodes 197989 elapsed_ms 2157
+UNSAT root 3 nodes 6584 elapsed_ms 41
+UNSAT root 4 nodes 1590 elapsed_ms 6
+UNSAT root 5 nodes 1 elapsed_ms 0
+UNSAT root 6 nodes 1 elapsed_ms 0
+UNSAT root 7 nodes 1 elapsed_ms 0
+UNSAT root 8 nodes 1 elapsed_ms 0
+UNSAT root 9 nodes 1 elapsed_ms 0
+DONE n 5 strict 0 target 18 roots 1..10 nodes 10080836 color_prunes 6505536
+real 150.55
+
+=== plus-A18-r0.log ===
+COMMAND ./cubic2plus 5 0 18 0 1
+GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124
+START root 0 index 0 second range 0..125
+real 635.91
+Completed second indices: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18
+SECOND 0 18 nodes 38315357
+INTERRUPTED (only printed SECOND branches are complete)
+
+=== A18-suffix12-20.log ===
+COMMAND ./cubic2resume 5 0 18 0 1 12 20
+GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124
+UNSAT root 0 nodes 10148228 elapsed_ms 92745
+DONE n 5 strict 0 target 18 roots 0..1 nodes 10148228 color_prunes 10021507
+real 96.43
+
+=== A18-suffix20-125.log ===
+COMMAND ./cubic2resume 5 0 18 0 1 20 125
+GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124
+UNSAT root 0 nodes 2907932 elapsed_ms 24740
+DONE n 5 strict 0 target 18 roots 0..1 nodes 2907932 color_prunes 2830120
+real 28.06
+
+=== cubic-A19.log ===
+COMMAND ./cubic2 5 0 19
+GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124
+UNSAT root 0 nodes 40302888 elapsed_ms 409638
+real 439.00
+
+=== cubic-A21.log ===
+COMMAND ./cubic2 5 0 21
+GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124
+UNSAT root 0 nodes 13728846 elapsed_ms 166243
+UNSAT root 1 nodes 3312849 elapsed_ms 33268
+UNSAT root 2 nodes 54120 elapsed_ms 455
+UNSAT root 3 nodes 921 elapsed_ms 4
+UNSAT root 4 nodes 179 elapsed_ms 0
+UNSAT root 5 nodes 1 elapsed_ms 0
+UNSAT root 6 nodes 1 elapsed_ms 0
+UNSAT root 7 nodes 1 elapsed_ms 0
+UNSAT root 8 nodes 1 elapsed_ms 0
+UNSAT root 9 nodes 1 elapsed_ms 0
+DONE n 5 strict 0 target 21 roots 0..10 nodes 17096920 color_prunes 15365874
+real 203.50
+
+=== cubic-C17.log ===
+COMMAND ./cubic2 5 1 17
+GENERATED n 5 strict 1 b3sum 158156 b4sum 51507715 roots 0 8 32 56 64 76 100 112 118 124
+START root 0 index 0
+real 298.42
+Completed second indices: 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18
+SECOND 0 18 nodes 38999873
+INTERRUPTED (only printed SECOND branches are complete)
+
+=== C17-r1-9.log ===
+COMMAND ./cubic2resume 5 1 17 1 10
+GENERATED n 5 strict 1 b3sum 158156 b4sum 51507715 roots 0 8 32 56 64 76 100 112 118 124
+UNSAT root 1 nodes 14727436 elapsed_ms 113008
+UNSAT root 2 nodes 368638 elapsed_ms 1926
+UNSAT root 3 nodes 10040 elapsed_ms 38
+UNSAT root 4 nodes 1819 elapsed_ms 5
+UNSAT root 5 nodes 262 elapsed_ms 0
+UNSAT root 6 nodes 1 elapsed_ms 0
+UNSAT root 7 nodes 1 elapsed_ms 0
+UNSAT root 8 nodes 1 elapsed_ms 0
+UNSAT root 9 nodes 1 elapsed_ms 0
+DONE n 5 strict 1 target 17 roots 1..10 nodes 15108199 color_prunes 15019096
+real 118.73
+
+=== C17-suffix11-19.log ===
+COMMAND ./cubic2resume 5 1 17 0 1 11 19
+GENERATED n 5 strict 1 b3sum 158156 b4sum 51507715 roots 0 8 32 56 64 76 100 112 118 124
+UNSAT root 0 nodes 18322729 elapsed_ms 138527
+DONE n 5 strict 1 target 17 roots 0..1 nodes 18322729 color_prunes 18123951
+real 142.38
+
+=== C17-suffix19-125.log ===
+COMMAND ./cubic2resume 5 1 17 0 1 19 125
+GENERATED n 5 strict 1 b3sum 158156 b4sum 51507715 roots 0 8 32 56 64 76 100 112 118 124
+UNSAT root 0 nodes 4446889 elapsed_ms 36624
+DONE n 5 strict 1 target 17 roots 0..1 nodes 4446889 color_prunes 4428302
+real 40.94
+
+=== cubic-5-1-15.log ===
+COMMAND ./cubic2 5 1 15
+GENERATED n 5 strict 1 b3sum 158156 b4sum 51507715 roots 0 8 32 56 64 76 100 112 118 124
+START root 0 index 0
+real 810.05
+Completed second indices: 1,2,3,4,5,6,7,8,9,10,11,12
+SECOND 0 12 nodes 120565668
+INTERRUPTED (only printed SECOND branches are complete)
+
+=== cubic-C16.log ===
+COMMAND ./cubic2 5 1 16
+GENERATED n 5 strict 1 b3sum 158156 b4sum 51507715 roots 0 8 32 56 64 76 100 112 118 124
+START root 0 index 0
+real 155.83
+Completed second indices: 1,2,3,4,5,6
+SECOND 0 6 nodes 16620567
+INTERRUPTED (only printed SECOND branches are complete)
+
+=== cubic-5-0-17.log ===
+COMMAND ./cubic2 5 0 17
+GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124
+START root 0 index 0
+real 291.22
+Completed second indices: 1,2,3,4,5,6
+SECOND 0 6 nodes 35129700
+INTERRUPTED (only printed SECOND branches are complete)
+
+=== cubic-5-0-16.log ===
+COMMAND ./cubic2 5 0 16
+GENERATED n 5 strict 0 b3sum 155640 b4sum 38157644 roots 0 8 32 56 64 76 100 112 118 124
+START root 0 index 0
+real 222.33
+Completed second indices: 
+INTERRUPTED (only printed SECOND branches are complete)
+
+=== greedyA5.log ===
+COMMAND ./greedy6 5 0 200000 16 43
+BEST 14 iter 140 (4,1,4) (2,0,2) (3,2,0) (3,3,2) (3,1,1) (2,2,3) (4,4,2) (0,3,4) (0,4,0) (4,0,0) (4,0,1) (0,3,1) (2,4,4) (0,0,3)
+DONE best 14
+real 49.02

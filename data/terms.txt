@@ -1,0 +1,7 @@
+# a(n): the largest number of points of the grid {0..n-1}^3 with no five on a common sphere (a plane is not a sphere)
+# n a(n); a(5) awaits a second independent search of the non-planar case (CERTIFICATE.md)
+1 1
+2 4
+3 9
+4 12
+5 17

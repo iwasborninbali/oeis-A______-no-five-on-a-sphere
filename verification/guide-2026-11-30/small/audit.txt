@@ -1,0 +1,18 @@
+small/q_2_5.cnf: 38 variables, 109 clauses
+  five-point clauses 56, of them not on one sphere: 0
+  four-point clauses 0, of them not on one circle: 0
+  point units: forced in [], forced out 0
+  other clauses 53; equal to the counter 'at least 5 of 8': True
+AUDIT PASSED
+small/q_3_10.cnf: 252 variables, 14212 clauses
+  five-point clauses 13788, of them not on one sphere: 0
+  four-point clauses 0, of them not on one circle: 0
+  point units: forced in [], forced out 0
+  other clauses 424; equal to the counter 'at least 10 of 27': True
+AUDIT PASSED
+small/q_3_9_strict.cnf: 234 variables, 16414 clauses
+  five-point clauses 16026, of them not on one sphere or plane: 0
+  four-point clauses 0, of them not on one circle: 0
+  point units: forced in [], forced out 0
+  other clauses 388; equal to the counter 'at least 9 of 27': True
+AUDIT PASSED

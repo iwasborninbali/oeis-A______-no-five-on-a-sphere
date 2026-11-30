@@ -1,0 +1,1 @@
+n=3 K=9: spheres 849, circles with >= 4 points 364, planes 491, planes with >= 9 points 15
