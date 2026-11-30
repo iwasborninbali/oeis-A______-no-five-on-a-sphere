@@ -1,0 +1,155 @@
+SETUP n=4 triples=41664 bytes=42663936
+WITNESS (0,0,0) (0,0,1) (0,0,2) (0,0,3) (0,1,1) (0,3,1) (1,1,1) (2,2,0) (2,3,0) (3,1,2) (3,3,3)
+PART 0 EXHAUSTED nodes=5998647
+COUNTS part=0 solutions=6852 weighted=6852 ms=3020
+WITNESS (0,0,1) (0,0,2) (0,0,3) (0,1,0) (0,3,3) (1,1,2) (1,3,1) (2,0,2) (3,2,0) (3,2,2) (3,3,0)
+PART 1 EXHAUSTED nodes=3648776
+COUNTS part=1 solutions=3340 weighted=3340 ms=1903
+WITNESS (0,0,2) (0,0,3) (0,1,0) (0,1,1) (0,2,2) (0,3,0) (1,1,2) (1,3,3) (2,1,1) (3,1,2) (3,2,0)
+PART 2 EXHAUSTED nodes=3213896
+COUNTS part=2 solutions=2852 weighted=2852 ms=1537
+WITNESS (0,0,3) (0,1,0) (0,1,1) (0,1,2) (0,2,3) (0,3,1) (1,2,2) (2,0,2) (2,3,3) (3,0,0) (3,2,1)
+PART 3 EXHAUSTED nodes=4342384
+COUNTS part=3 solutions=4552 weighted=4552 ms=2036
+WITNESS (0,1,0) (0,1,1) (0,1,2) (0,2,3) (1,0,3) (1,2,2) (2,0,2) (2,2,3) (3,0,0) (3,3,1) (3,3,3)
+PART 4 EXHAUSTED nodes=2486912
+COUNTS part=4 solutions=1541 weighted=1541 ms=1166
+WITNESS (0,1,1) (0,1,2) (0,1,3) (0,2,0) (1,0,0) (1,2,1) (2,0,1) (2,2,0) (3,0,3) (3,3,0) (3,3,2)
+PART 5 EXHAUSTED nodes=1714392
+COUNTS part=5 solutions=739 weighted=739 ms=790
+WITNESS (0,1,2) (0,1,3) (0,2,0) (0,2,1) (0,3,3) (1,3,2) (2,0,1) (2,1,2) (3,0,0) (3,0,2) (3,3,1)
+PART 6 EXHAUSTED nodes=1549092
+COUNTS part=6 solutions=675 weighted=675 ms=703
+WITNESS (0,1,3) (0,2,0) (0,2,1) (0,2,2) (1,0,2) (1,3,3) (2,1,2) (2,3,1) (3,0,1) (3,0,3) (3,3,0)
+PART 7 EXHAUSTED nodes=1850930
+COUNTS part=7 solutions=1141 weighted=1141 ms=860
+WITNESS (0,2,0) (0,2,1) (0,2,2) (0,3,0) (1,0,3) (1,1,2) (1,2,1) (2,2,1) (3,0,3) (3,1,1) (3,3,1)
+PART 8 EXHAUSTED nodes=1426722
+COUNTS part=8 solutions=592 weighted=592 ms=667
+WITNESS (0,2,1) (0,2,2) (0,2,3) (0,3,0) (1,0,0) (1,1,1) (2,0,0) (2,3,1) (3,0,3) (3,1,2) (3,3,2)
+PART 9 EXHAUSTED nodes=1099977
+COUNTS part=9 solutions=493 weighted=493 ms=497
+WITNESS (0,2,2) (0,2,3) (0,3,0) (0,3,3) (1,0,0) (1,1,0) (1,1,1) (1,3,1) (2,3,3) (3,0,1) (3,2,1)
+PART 10 EXHAUSTED nodes=971541
+COUNTS part=10 solutions=394 weighted=394 ms=446
+WITNESS (0,2,3) (0,3,0) (0,3,1) (0,3,3) (1,0,0) (1,0,2) (1,2,1) (2,0,1) (2,2,1) (3,1,0) (3,2,1)
+PART 11 EXHAUSTED nodes=998326
+COUNTS part=11 solutions=335 weighted=335 ms=566
+WITNESS (0,3,0) (0,3,1) (0,3,2) (0,3,3) (1,0,1) (1,2,1) (1,3,2) (2,1,0) (3,0,0) (3,1,3) (3,3,2)
+PART 12 EXHAUSTED nodes=1194098
+COUNTS part=12 solutions=539 weighted=539 ms=557
+WITNESS (0,3,1) (0,3,2) (0,3,3) (1,0,0) (1,0,1) (1,1,1) (2,2,1) (2,3,0) (2,3,2) (3,0,0) (3,3,3)
+PART 13 EXHAUSTED nodes=709520
+COUNTS part=13 solutions=80 weighted=80 ms=323
+WITNESS (0,3,2) (0,3,3) (1,0,0) (1,0,1) (1,0,3) (1,1,1) (2,2,1) (2,3,0) (2,3,2) (3,0,0) (3,3,3)
+PART 14 EXHAUSTED nodes=581330
+COUNTS part=14 solutions=45 weighted=45 ms=275
+WITNESS (0,3,3) (1,0,0) (1,0,1) (1,0,2) (1,1,2) (1,2,1) (2,1,1) (2,3,0) (3,0,1) (3,1,3) (3,3,3)
+PART 15 EXHAUSTED nodes=690080
+COUNTS part=15 solutions=102 weighted=102 ms=323
+WITNESS (1,0,0) (1,0,1) (1,1,3) (2,0,2) (2,1,2) (2,2,2) (2,3,2) (2,3,3) (3,0,0) (3,2,3) (3,3,1)
+PART 16 EXHAUSTED nodes=253535
+COUNTS part=16 solutions=4 weighted=4 ms=110
+WITNESS (1,0,1) (1,1,3) (1,3,0) (2,0,2) (2,0,3) (2,1,2) (2,2,2) (2,3,2) (3,2,3) (3,3,0) (3,3,1)
+PART 17 EXHAUSTED nodes=152547
+COUNTS part=17 solutions=3 weighted=3 ms=62
+WITNESS (1,0,2) (1,0,3) (1,1,0) (2,0,1) (2,1,1) (2,2,1) (2,3,0) (2,3,1) (3,0,3) (3,2,0) (3,3,2)
+PART 18 EXHAUSTED nodes=133196
+COUNTS part=18 solutions=4 weighted=4 ms=61
+WITNESS (1,0,3) (1,1,0) (1,3,1) (2,2,0) (2,2,1) (2,2,2) (2,2,3) (2,3,0) (3,0,3) (3,1,3) (3,3,2)
+PART 19 EXHAUSTED nodes=171460
+COUNTS part=19 solutions=3 weighted=3 ms=78
+PART 20 EXHAUSTED nodes=94322
+COUNTS part=20 solutions=0 weighted=0 ms=47
+PART 21 EXHAUSTED nodes=51785
+COUNTS part=21 solutions=0 weighted=0 ms=21
+PART 22 EXHAUSTED nodes=47197
+COUNTS part=22 solutions=0 weighted=0 ms=26
+PART 23 EXHAUSTED nodes=67095
+COUNTS part=23 solutions=0 weighted=0 ms=49
+WITNESS (1,2,0) (1,3,2) (1,3,3) (2,0,0) (2,0,1) (2,1,1) (2,2,1) (2,3,1) (3,0,2) (3,1,0) (3,3,3)
+PART 24 EXHAUSTED nodes=51459
+COUNTS part=24 solutions=1 weighted=1 ms=21
+PART 25 EXHAUSTED nodes=32459
+COUNTS part=25 solutions=0 weighted=0 ms=13
+PART 26 EXHAUSTED nodes=28200
+COUNTS part=26 solutions=0 weighted=0 ms=12
+WITNESS (1,2,3) (1,3,0) (1,3,1) (2,0,2) (2,0,3) (2,1,2) (2,2,2) (2,3,2) (3,0,1) (3,1,3) (3,3,0)
+PART 27 EXHAUSTED nodes=34645
+COUNTS part=27 solutions=1 weighted=1 ms=13
+PART 28 EXHAUSTED nodes=33872
+COUNTS part=28 solutions=0 weighted=0 ms=15
+PART 29 EXHAUSTED nodes=21902
+COUNTS part=29 solutions=0 weighted=0 ms=11
+PART 30 EXHAUSTED nodes=17965
+COUNTS part=30 solutions=0 weighted=0 ms=7
+PART 31 EXHAUSTED nodes=16503
+COUNTS part=31 solutions=0 weighted=0 ms=6
+PART 32 EXHAUSTED nodes=6368
+COUNTS part=32 solutions=0 weighted=0 ms=2
+PART 33 EXHAUSTED nodes=3359
+COUNTS part=33 solutions=0 weighted=0 ms=1
+PART 34 EXHAUSTED nodes=2947
+COUNTS part=34 solutions=0 weighted=0 ms=1
+PART 35 EXHAUSTED nodes=3347
+COUNTS part=35 solutions=0 weighted=0 ms=1
+PART 36 EXHAUSTED nodes=1588
+COUNTS part=36 solutions=0 weighted=0 ms=0
+PART 37 EXHAUSTED nodes=1136
+COUNTS part=37 solutions=0 weighted=0 ms=0
+PART 38 EXHAUSTED nodes=865
+COUNTS part=38 solutions=0 weighted=0 ms=0
+PART 39 EXHAUSTED nodes=832
+COUNTS part=39 solutions=0 weighted=0 ms=0
+PART 40 EXHAUSTED nodes=600
+COUNTS part=40 solutions=0 weighted=0 ms=0
+PART 41 EXHAUSTED nodes=549
+COUNTS part=41 solutions=0 weighted=0 ms=0
+PART 42 EXHAUSTED nodes=441
+COUNTS part=42 solutions=0 weighted=0 ms=0
+PART 43 EXHAUSTED nodes=237
+COUNTS part=43 solutions=0 weighted=0 ms=0
+PART 44 EXHAUSTED nodes=177
+COUNTS part=44 solutions=0 weighted=0 ms=0
+PART 45 EXHAUSTED nodes=143
+COUNTS part=45 solutions=0 weighted=0 ms=0
+PART 46 EXHAUSTED nodes=115
+COUNTS part=46 solutions=0 weighted=0 ms=0
+PART 47 EXHAUSTED nodes=71
+COUNTS part=47 solutions=0 weighted=0 ms=0
+PART 48 EXHAUSTED nodes=13
+COUNTS part=48 solutions=0 weighted=0 ms=0
+PART 49 EXHAUSTED nodes=8
+COUNTS part=49 solutions=0 weighted=0 ms=0
+PART 50 EXHAUSTED nodes=5
+COUNTS part=50 solutions=0 weighted=0 ms=0
+PART 51 EXHAUSTED nodes=4
+COUNTS part=51 solutions=0 weighted=0 ms=0
+PART 52 EXHAUSTED nodes=3
+COUNTS part=52 solutions=0 weighted=0 ms=0
+PART 53 EXHAUSTED nodes=2
+COUNTS part=53 solutions=0 weighted=0 ms=0
+PART 54 EXHAUSTED nodes=1
+COUNTS part=54 solutions=0 weighted=0 ms=0
+PART 55 EXHAUSTED nodes=1
+COUNTS part=55 solutions=0 weighted=0 ms=0
+PART 56 EXHAUSTED nodes=1
+COUNTS part=56 solutions=0 weighted=0 ms=0
+PART 57 EXHAUSTED nodes=1
+COUNTS part=57 solutions=0 weighted=0 ms=0
+PART 58 EXHAUSTED nodes=1
+COUNTS part=58 solutions=0 weighted=0 ms=0
+PART 59 EXHAUSTED nodes=1
+COUNTS part=59 solutions=0 weighted=0 ms=0
+PART 60 EXHAUSTED nodes=1
+COUNTS part=60 solutions=0 weighted=0 ms=0
+PART 61 EXHAUSTED nodes=1
+COUNTS part=61 solutions=0 weighted=0 ms=0
+PART 62 EXHAUSTED nodes=1
+COUNTS part=62 solutions=0 weighted=0 ms=0
+PART 63 EXHAUSTED nodes=1
+COUNTS part=63 solutions=0 weighted=0 ms=0
+TOTAL solutions=24288 weighted=24288
+real 16.39
+user 16.31
+sys 0.04
