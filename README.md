@@ -1,7 +1,7 @@
 # OEIS candidate (no A-number yet): points of the cubic grid with no five on a sphere
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted; no A-number yet** (lab registry, 4 Dec 2026).
+**OEIS status: not submitted; no A-number yet** (lab registry, 5 Dec 2026).
 
 - A______, maximum number of points of the n X n X n grid with no five on a sphere (a plane is not a sphere): **verified** (2026-11-30: a(5) = 17 confirmed: a second, separately written exhaustive search by a second ChatGPT agent (1,953 parts, 464,020,460 nodes, no non-planar set of 18 points), read, its ledger checked and replayed whole by the guide; certificate complete for n = 1..5). Certificate: complete.
 
